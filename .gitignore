@@ -1,0 +1,11 @@
+node_modules
+.next
+.env
+.env.local
+*.log
+.DS_Store
+next-env.d.ts
+
+# large fankit archives (keep exports in public/assets/img/ instead)
+public/assets/*.zip
+.DS_Store

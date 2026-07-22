@@ -1,0 +1,3587 @@
+{
+  "fetchedAt": "2026-07-21T20:56:59.679Z",
+  "scaling": "value = base_L11 * 1.1^(level-11)",
+  "cards": [
+    {
+      "name": "Archer Queen",
+      "type": "Troop",
+      "rarity": "Champion",
+      "elixir": 5,
+      "hitSpeed": 1.2,
+      "targets": "Air & Ground",
+      "flying": false,
+      "count": 1,
+      "attributes": {
+        "Cost": "5",
+        "Hit Speed": "1.2 sec",
+        "First Hit Speed": "0.3 sec",
+        "Speed": "Medium (60)",
+        "Deploy Time": "1 sec",
+        "Range": "5",
+        "Projectile Speed": "800",
+        "Target": "Air & Ground",
+        "Count": "x1",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Champion"
+      },
+      "firstHitSpeed": 0.3,
+      "deployTime": "1 sec",
+      "speed": "Medium (60)",
+      "range": "5",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 1000,
+          "damage": 225
+        }
+      ]
+    },
+    {
+      "name": "Archers",
+      "type": "Troop",
+      "rarity": "Common",
+      "elixir": 3,
+      "hitSpeed": 0.9,
+      "targets": "Air & Ground",
+      "flying": false,
+      "count": 2,
+      "attributes": {
+        "Cost": "3",
+        "Hit Speed": "0.9 sec",
+        "First Hit Speed": "0.5 sec",
+        "Speed": "Medium (60)",
+        "Deploy Time": "1 sec",
+        "Range": "5",
+        "Projectile Speed": "600",
+        "Target": "Air & Ground",
+        "Count": "x2",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Common"
+      },
+      "firstHitSpeed": 0.5,
+      "deployTime": "1 sec",
+      "speed": "Medium (60)",
+      "range": "5",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 304,
+          "damage": 112
+        }
+      ]
+    },
+    {
+      "name": "Baby Dragon",
+      "type": "Troop",
+      "rarity": "Epic",
+      "elixir": 4,
+      "hitSpeed": 1.5,
+      "targets": "Air & Ground",
+      "flying": true,
+      "count": 1,
+      "attributes": {
+        "Cost": "4",
+        "Hit Speed": "1.5 sec",
+        "First Hit Speed": "0.3 sec",
+        "Speed": "Fast (90)",
+        "Deploy Time": "1 sec",
+        "Range": "3.5",
+        "Splash Radius": "1.5",
+        "Projectile Speed": "500",
+        "Target": "Air & Ground",
+        "Count": "x1",
+        "Transport": "Air",
+        "Type": "Troop",
+        "Rarity": "Epic"
+      },
+      "firstHitSpeed": 0.3,
+      "deployTime": "1 sec",
+      "speed": "Fast (90)",
+      "range": "3.5",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 1152,
+          "damage": 168
+        }
+      ]
+    },
+    {
+      "name": "Balloon",
+      "type": "Troop",
+      "rarity": "Epic",
+      "elixir": 5,
+      "hitSpeed": 2,
+      "targets": "Buildings",
+      "flying": true,
+      "count": 1,
+      "attributes": {
+        "Cost": "5",
+        "Hit Speed": "2 sec",
+        "First Hit Speed": "0.2 sec",
+        "Speed": "Medium (60)",
+        "Deploy Time": "1 sec",
+        "Range": "Melee: Short (0.1)",
+        "Target": "Buildings",
+        "Count": "x1",
+        "Transport": "Air",
+        "Type": "Troop",
+        "Rarity": "Epic"
+      },
+      "firstHitSpeed": 0.2,
+      "deployTime": "1 sec",
+      "speed": "Medium (60)",
+      "range": "Melee: Short (0.1)",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 1679,
+          "damage": 640
+        }
+      ]
+    },
+    {
+      "name": "Bandit",
+      "type": "Troop",
+      "rarity": "Legendary",
+      "elixir": 3,
+      "hitSpeed": 1,
+      "targets": "Ground",
+      "flying": false,
+      "count": 1,
+      "attributes": {
+        "Cost": "3",
+        "Hit Speed": "1 sec",
+        "First Hit Speed": "0.4 sec",
+        "Speed": "Fast (90)",
+        "Deploy Time": "1 sec",
+        "Range": "Melee: Short (0.75)",
+        "Target": "Ground",
+        "Count": "x1",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Legendary"
+      },
+      "firstHitSpeed": 0.4,
+      "deployTime": "1 sec",
+      "speed": "Fast (90)",
+      "range": "Melee: Short (0.75)",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 906,
+          "damage": 194
+        }
+      ]
+    },
+    {
+      "name": "Barbarians",
+      "type": "Troop",
+      "rarity": "Common",
+      "elixir": 5,
+      "hitSpeed": 1.3,
+      "targets": "Ground",
+      "flying": false,
+      "count": 5,
+      "attributes": {
+        "Cost": "5",
+        "Hit Speed": "1.3 sec",
+        "First Hit Speed": "0.4 sec",
+        "Speed": "Medium (60)",
+        "Deploy Time": "1 sec",
+        "Range": "Melee: Short (0.7)",
+        "Target": "Ground",
+        "Count": "x5",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Common"
+      },
+      "firstHitSpeed": 0.4,
+      "deployTime": "1 sec",
+      "speed": "Medium (60)",
+      "range": "Melee: Short (0.7)",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 670,
+          "damage": 191
+        }
+      ]
+    },
+    {
+      "name": "Bats",
+      "type": "Troop",
+      "rarity": "Common",
+      "elixir": 2,
+      "hitSpeed": 1.3,
+      "targets": "Air & Ground",
+      "flying": true,
+      "count": 5,
+      "attributes": {
+        "Cost": "2",
+        "Hit Speed": "1.3 sec",
+        "First Hit Speed": "0.6 sec",
+        "Speed": "Very Fast (120)",
+        "Deploy Time": "1 sec",
+        "Range": "Melee: Medium (1.2)",
+        "Target": "Air & Ground",
+        "Count": "x5",
+        "Transport": "Air",
+        "Type": "Troop",
+        "Rarity": "Common"
+      },
+      "firstHitSpeed": 0.6,
+      "deployTime": "1 sec",
+      "speed": "Very Fast (120)",
+      "range": "Melee: Medium (1.2)",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 81,
+          "damage": 81
+        }
+      ]
+    },
+    {
+      "name": "Battle Healer",
+      "type": "Troop",
+      "rarity": "Rare",
+      "elixir": 4,
+      "hitSpeed": 1.5,
+      "targets": "Ground",
+      "flying": false,
+      "count": 1,
+      "attributes": {
+        "Cost": "4",
+        "Hit Speed": "1.5 sec",
+        "First Hit Speed": "0.3 sec",
+        "Speed": "Medium (60)",
+        "Deploy Time": "1 sec",
+        "Range": "Melee: Long (1.6)",
+        "Target": "Ground",
+        "Count": "x1",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Rare"
+      },
+      "firstHitSpeed": 0.3,
+      "deployTime": "1 sec",
+      "speed": "Medium (60)",
+      "range": "Melee: Long (1.6)",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 1717,
+          "damage": 148
+        }
+      ]
+    },
+    {
+      "name": "Battle Ram",
+      "type": "Troop",
+      "rarity": "Rare",
+      "elixir": 4,
+      "hitSpeed": null,
+      "targets": "Buildings",
+      "flying": false,
+      "count": 1,
+      "attributes": {
+        "Cost": "4",
+        "Speed": "Medium (60)",
+        "Deploy Time": "1 sec",
+        "Range": "Melee: Short (0.5)",
+        "Target": "Buildings",
+        "Count": "x1",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Rare"
+      },
+      "firstHitSpeed": null,
+      "deployTime": "1 sec",
+      "speed": "Medium (60)",
+      "range": "Melee: Short (0.5)",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": "ram",
+          "hp": 967,
+          "damage": 286
+        },
+        {
+          "unit": null,
+          "hp": 670,
+          "damage": 191
+        }
+      ]
+    },
+    {
+      "name": "Berserker",
+      "type": "Troop",
+      "rarity": "Common",
+      "elixir": 2,
+      "hitSpeed": 0.6,
+      "targets": "Ground",
+      "flying": false,
+      "count": 1,
+      "attributes": {
+        "Cost": "2",
+        "Hit Speed": "0.6 sec",
+        "First Hit Speed": "0.2 sec",
+        "Speed": "Fast (90)",
+        "Deploy Time": "1 sec",
+        "Range": "Melee: Short (0.8)",
+        "Target": "Ground",
+        "Count": "x1",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Common"
+      },
+      "firstHitSpeed": 0.2,
+      "deployTime": "1 sec",
+      "speed": "Fast (90)",
+      "range": "Melee: Short (0.8)",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 896,
+          "damage": 102
+        }
+      ]
+    },
+    {
+      "name": "Bomber",
+      "type": "Troop",
+      "rarity": "Common",
+      "elixir": 2,
+      "hitSpeed": 1.8,
+      "targets": "Ground",
+      "flying": false,
+      "count": 1,
+      "attributes": {
+        "Cost": "2",
+        "Hit Speed": "1.8 sec",
+        "First Hit Speed": "0.2 sec",
+        "Speed": "Medium (60)",
+        "Deploy Time": "1 sec",
+        "Range": "4.5",
+        "Splash Radius": "1.5",
+        "Projectile Speed": "400",
+        "Target": "Ground",
+        "Count": "x1",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Common"
+      },
+      "firstHitSpeed": 0.2,
+      "deployTime": "1 sec",
+      "speed": "Medium (60)",
+      "range": "4.5",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 304,
+          "damage": 225
+        }
+      ]
+    },
+    {
+      "name": "Boss Bandit",
+      "type": "Troop",
+      "rarity": "Champion",
+      "elixir": 6,
+      "hitSpeed": 1.2,
+      "targets": "Ground",
+      "flying": false,
+      "count": 1,
+      "attributes": {
+        "Cost": "6",
+        "Hit Speed": "1.2 sec",
+        "First Hit Speed": "0.4 sec",
+        "Speed": "Fast (90)",
+        "Deploy Time": "1 sec",
+        "Range": "Melee: Short (0.8)",
+        "Target": "Ground",
+        "Count": "x1",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Champion"
+      },
+      "firstHitSpeed": 0.4,
+      "deployTime": "1 sec",
+      "speed": "Fast (90)",
+      "range": "Melee: Short (0.8)",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 2624,
+          "damage": 268
+        }
+      ]
+    },
+    {
+      "name": "Bowler",
+      "type": "Troop",
+      "rarity": "Epic",
+      "elixir": 5,
+      "hitSpeed": 2.5,
+      "targets": "Ground",
+      "flying": false,
+      "count": 1,
+      "attributes": {
+        "Cost": "5",
+        "Hit Speed": "2.5 sec",
+        "First Hit Speed": "0.5 sec",
+        "Speed": "Slow (45)",
+        "Deploy Time": "1 sec",
+        "Range": "4",
+        "Projectile Range": "7.5",
+        "Projectile Width": "3.6",
+        "Projectile Speed": "170",
+        "Target": "Ground",
+        "Count": "1x",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Epic"
+      },
+      "firstHitSpeed": 0.5,
+      "deployTime": "1 sec",
+      "speed": "Slow (45)",
+      "range": "4",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 2081,
+          "damage": 289
+        }
+      ]
+    },
+    {
+      "name": "Cannon Cart",
+      "type": "Troop",
+      "rarity": "Epic",
+      "elixir": 5,
+      "hitSpeed": 0.9,
+      "targets": "Ground",
+      "flying": false,
+      "count": 1,
+      "attributes": {
+        "Cost": "5",
+        "Hit Speed": "0.9 sec",
+        "First Hit Speed": "0.5 sec",
+        "Speed": "Medium (60)",
+        "Deploy Time": "1 sec",
+        "Range": "5.5",
+        "Projectile Speed": "1000",
+        "Target": "Ground",
+        "Count": "x1",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Epic"
+      },
+      "firstHitSpeed": 0.5,
+      "deployTime": "1 sec",
+      "speed": "Medium (60)",
+      "range": "5.5",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 1809,
+          "damage": 212
+        }
+      ]
+    },
+    {
+      "name": "Dark Prince",
+      "type": "Troop",
+      "rarity": "Epic",
+      "elixir": 4,
+      "hitSpeed": 1.3,
+      "targets": "Ground",
+      "flying": false,
+      "count": 1,
+      "attributes": {
+        "Cost": "4",
+        "Hit Speed": "1.3 sec",
+        "First Hit Speed": "0.4 sec",
+        "Speed": "Medium (60)",
+        "Deploy Time": "1 sec",
+        "Range": "Melee: Medium (1.2)",
+        "Splash Radius": "1.1",
+        "Target": "Ground",
+        "Count": "x1",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Epic"
+      },
+      "firstHitSpeed": 0.4,
+      "deployTime": "1 sec",
+      "speed": "Medium (60)",
+      "range": "Melee: Medium (1.2)",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 1200,
+          "damage": 266
+        }
+      ]
+    },
+    {
+      "name": "Dart Goblin",
+      "type": "Troop",
+      "rarity": "Rare",
+      "elixir": 3,
+      "hitSpeed": 0.8,
+      "targets": "Air & Ground",
+      "flying": false,
+      "count": 1,
+      "attributes": {
+        "Cost": "3",
+        "Hit Speed": "0.8 sec",
+        "First Hit Speed": "0.35 sec",
+        "Speed": "Very Fast (120)",
+        "Deploy Time": "1 sec",
+        "Range": "6.5",
+        "Projectile Speed": "800",
+        "Target": "Air & Ground",
+        "Count": "x1",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Rare"
+      },
+      "firstHitSpeed": 0.35,
+      "deployTime": "1 sec",
+      "speed": "Very Fast (120)",
+      "range": "6.5",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 261,
+          "damage": 156
+        }
+      ]
+    },
+    {
+      "name": "Electro Dragon",
+      "type": "Troop",
+      "rarity": "Epic",
+      "elixir": 5,
+      "hitSpeed": 2.1,
+      "targets": "Air & Ground",
+      "flying": true,
+      "count": 1,
+      "attributes": {
+        "Cost": "5",
+        "Hit Speed": "2.1 sec",
+        "First Hit Speed": "0.7 sec",
+        "Stun Duration": "0.5 sec",
+        "Speed": "Medium (60)",
+        "Deploy Time": "1 sec",
+        "Range": "3.5",
+        "Target": "Air & Ground",
+        "Count": "x1",
+        "Transport": "Air",
+        "Type": "Troop",
+        "Rarity": "Epic"
+      },
+      "firstHitSpeed": 0.7,
+      "deployTime": "1 sec",
+      "speed": "Medium (60)",
+      "range": "3.5",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 949,
+          "damage": 192
+        }
+      ]
+    },
+    {
+      "name": "Electro Giant",
+      "type": "Troop",
+      "rarity": "Epic",
+      "elixir": 7,
+      "hitSpeed": 1.8,
+      "targets": "Buildings",
+      "flying": false,
+      "count": 1,
+      "attributes": {
+        "Cost": "7",
+        "Hit Speed": "1.8 sec",
+        "First Hit Speed": "1 sec",
+        "Speed": "Slow (45)",
+        "Deploy Time": "1 sec",
+        "Range": "Melee: Medium (1.2)",
+        "Target": "Buildings",
+        "Count": "x1",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Epic"
+      },
+      "firstHitSpeed": 1,
+      "deployTime": "1 sec",
+      "speed": "Slow (45)",
+      "range": "Melee: Medium (1.2)",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 3952,
+          "damage": 163
+        }
+      ]
+    },
+    {
+      "name": "Electro Spirit",
+      "type": "Troop",
+      "rarity": "Common",
+      "elixir": 1,
+      "hitSpeed": null,
+      "targets": "Air & Ground",
+      "flying": false,
+      "count": 1,
+      "attributes": {
+        "Cost": "1",
+        "Stun Duration": "0.5 sec",
+        "Speed": "Very Fast (120)",
+        "Deploy Time": "1 sec",
+        "Range": "2.5",
+        "Target": "Air & Ground",
+        "Count": "x1",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Common"
+      },
+      "firstHitSpeed": null,
+      "deployTime": "1 sec",
+      "speed": "Very Fast (120)",
+      "range": "2.5",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 230,
+          "damage": 99
+        }
+      ]
+    },
+    {
+      "name": "Electro Wizard",
+      "type": "Troop",
+      "rarity": "Legendary",
+      "elixir": 4,
+      "hitSpeed": 1.8,
+      "targets": "Air & Ground",
+      "flying": false,
+      "count": null,
+      "attributes": {
+        "Cost": "4",
+        "Hit Speed": "1.8 sec",
+        "First Hit Speed": "0.6 sec",
+        "Stun Duration": "0.5 sec",
+        "Speed": "Fast (90)",
+        "Deploy Time": "1 sec",
+        "Range": "5",
+        "Target": "Air & Ground",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Legendary"
+      },
+      "firstHitSpeed": 0.6,
+      "deployTime": "1 sec",
+      "speed": "Fast (90)",
+      "range": "5",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 714,
+          "damage": 115
+        }
+      ]
+    },
+    {
+      "name": "Elite Barbarians",
+      "type": "Troop",
+      "rarity": "Common",
+      "elixir": 6,
+      "hitSpeed": 1.4,
+      "targets": "Ground",
+      "flying": false,
+      "count": 2,
+      "attributes": {
+        "Cost": "6",
+        "Hit Speed": "1.4 sec",
+        "First Hit Speed": "0.5 sec",
+        "Speed": "Fast (90)",
+        "Deploy Time": "1 sec",
+        "Range": "Melee: Medium (1.2)",
+        "Target": "Ground",
+        "Count": "x2",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Common"
+      },
+      "firstHitSpeed": 0.5,
+      "deployTime": "1 sec",
+      "speed": "Fast (90)",
+      "range": "Melee: Medium (1.2)",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 1341,
+          "damage": 384
+        }
+      ]
+    },
+    {
+      "name": "Elixir Golem",
+      "type": "Troop",
+      "rarity": "Rare",
+      "elixir": 3,
+      "hitSpeed": 1.1,
+      "targets": "Buildings",
+      "flying": false,
+      "count": 1,
+      "attributes": {
+        "Cost": "3",
+        "Hit Speed": "1.1 sec",
+        "First Hit Speed": "0.8 sec",
+        "Speed": "Slow (45)",
+        "Deploy Time": "1 sec",
+        "Range": "Melee: Short (0.8)",
+        "Target": "Buildings",
+        "Count": "x1",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Rare"
+      },
+      "firstHitSpeed": 0.8,
+      "deployTime": "1 sec",
+      "speed": "Slow (45)",
+      "range": "Melee: Short (0.8)",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": "golem",
+          "hp": 1569,
+          "damage": 253
+        },
+        {
+          "unit": "mite",
+          "hp": 762,
+          "damage": null
+        },
+        {
+          "unit": "blob",
+          "hp": 360,
+          "damage": null
+        }
+      ]
+    },
+    {
+      "name": "Executioner",
+      "type": "Troop",
+      "rarity": "Epic",
+      "elixir": 5,
+      "hitSpeed": 0.9,
+      "targets": "Air & Ground",
+      "flying": false,
+      "count": 1,
+      "attributes": {
+        "Cost": "5",
+        "Hit Speed": "0.9 sec",
+        "First Hit Speed": "0.5 sec",
+        "Axe Time": "1.5 sec",
+        "Speed": "Medium (60)",
+        "Deploy Time": "1 sec",
+        "Range": "4.5",
+        "Projectile Range": "7.5",
+        "Projectile Width": "2",
+        "Projectile Speed": "550",
+        "Target": "Air & Ground",
+        "Count": "x1",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Epic"
+      },
+      "firstHitSpeed": 0.5,
+      "deployTime": "1 sec",
+      "speed": "Medium (60)",
+      "range": "4.5",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 1280,
+          "damage": 168
+        }
+      ]
+    },
+    {
+      "name": "Fire Spirit",
+      "type": "Troop",
+      "rarity": "Common",
+      "elixir": 1,
+      "hitSpeed": null,
+      "targets": "Air & Ground",
+      "flying": false,
+      "count": 1,
+      "attributes": {
+        "Cost": "1",
+        "Speed": "Very Fast (120)",
+        "Deploy Time": "1 sec",
+        "Range": "2.5",
+        "Splash Radius": "2.3",
+        "Target": "Air & Ground",
+        "Count": "x1",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Common"
+      },
+      "firstHitSpeed": null,
+      "deployTime": "1 sec",
+      "speed": "Very Fast (120)",
+      "range": "2.5",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 230,
+          "damage": 207
+        }
+      ]
+    },
+    {
+      "name": "Firecracker",
+      "type": "Troop",
+      "rarity": "Common",
+      "elixir": 3,
+      "hitSpeed": 3,
+      "targets": "Air & Ground",
+      "flying": false,
+      "count": 1,
+      "attributes": {
+        "Cost": "3",
+        "Hit Speed": "3 sec",
+        "First Hit Speed": "0.65 sec",
+        "Speed": "Fast (90)",
+        "Deploy Time": "1 sec",
+        "Range": "6",
+        "Projectile Range": "11",
+        "Projectile Radius": "0.4",
+        "Projectile Speed": "550",
+        "Target": "Air & Ground",
+        "Count": "x1",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Common"
+      },
+      "firstHitSpeed": 0.65,
+      "deployTime": "1 sec",
+      "speed": "Fast (90)",
+      "range": "6",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 304,
+          "damage": 64
+        }
+      ]
+    },
+    {
+      "name": "Fisherman",
+      "type": "Troop",
+      "rarity": "Legendary",
+      "elixir": 3,
+      "hitSpeed": 1.3,
+      "targets": "Ground",
+      "flying": false,
+      "count": 1,
+      "attributes": {
+        "Cost": "3",
+        "Hit Speed": "1.3 sec",
+        "First Hit Speed": "0.1 sec",
+        "Speed": "Medium (60)",
+        "Deploy Time": "1 sec",
+        "Range": "Melee: Medium (1.2)",
+        "Target": "Ground",
+        "Count": "1",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Legendary"
+      },
+      "firstHitSpeed": 0.1,
+      "deployTime": "1 sec",
+      "speed": "Medium (60)",
+      "range": "Melee: Medium (1.2)",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 870,
+          "damage": 194
+        }
+      ]
+    },
+    {
+      "name": "Flying Machine",
+      "type": "Troop",
+      "rarity": "Rare",
+      "elixir": 4,
+      "hitSpeed": 1.1,
+      "targets": "Air & Ground",
+      "flying": true,
+      "count": 1,
+      "attributes": {
+        "Cost": "4",
+        "Hit Speed": "1.1 sec",
+        "First Hit Speed": "0.5 sec",
+        "Speed": "Fast (90)",
+        "Deploy Time": "1 sec",
+        "Range": "6",
+        "Projectile Speed": "800",
+        "Target": "Air & Ground",
+        "Count": "x1",
+        "Transport": "Air",
+        "Type": "Troop",
+        "Rarity": "Rare"
+      },
+      "firstHitSpeed": 0.5,
+      "deployTime": "1 sec",
+      "speed": "Fast (90)",
+      "range": "6",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 614,
+          "damage": 171
+        }
+      ]
+    },
+    {
+      "name": "Furnace",
+      "type": "Troop",
+      "rarity": "Rare",
+      "elixir": 4,
+      "hitSpeed": 1.8,
+      "targets": "Air & Ground",
+      "flying": false,
+      "count": 1,
+      "attributes": {
+        "Cost": "4",
+        "Hit Speed": "1.8 sec",
+        "Speed": "Medium (60)",
+        "Deploy Time": "1 sec",
+        "Spawn Speed": "7 sec",
+        "Range": "6",
+        "Target": "Air & Ground",
+        "Count": "1x",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Rare"
+      },
+      "firstHitSpeed": null,
+      "deployTime": "1 sec",
+      "speed": "Medium (60)",
+      "range": "6",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 727,
+          "damage": 179
+        },
+        {
+          "unit": "fire",
+          "hp": 230,
+          "damage": 207
+        }
+      ]
+    },
+    {
+      "name": "Giant",
+      "type": "Troop",
+      "rarity": "Rare",
+      "elixir": 5,
+      "hitSpeed": 1.5,
+      "targets": "Buildings",
+      "flying": false,
+      "count": 1,
+      "attributes": {
+        "Cost": "5",
+        "Hit Speed": "1.5 sec",
+        "First Hit Speed": "0.5 sec",
+        "Speed": "Slow (45)",
+        "Deploy Time": "1 sec",
+        "Range": "Melee: Medium (1.2)",
+        "Target": "Buildings",
+        "Count": "x1",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Rare"
+      },
+      "firstHitSpeed": 0.5,
+      "deployTime": "1 sec",
+      "speed": "Slow (45)",
+      "range": "Melee: Medium (1.2)",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 4090,
+          "damage": 253
+        }
+      ]
+    },
+    {
+      "name": "Giant Skeleton",
+      "type": "Troop",
+      "rarity": "Epic",
+      "elixir": 6,
+      "hitSpeed": 1.3,
+      "targets": "Ground",
+      "flying": false,
+      "count": 1,
+      "attributes": {
+        "Cost": "6",
+        "Hit Speed": "1.3 sec",
+        "First Hit Speed": "0.3 sec",
+        "Speed": "Medium (60)",
+        "Deploy Time": "1 sec",
+        "Range": "Melee: Short (0.8)",
+        "Target": "Ground",
+        "Count": "x1",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Epic"
+      },
+      "firstHitSpeed": 0.3,
+      "deployTime": "1 sec",
+      "speed": "Medium (60)",
+      "range": "Melee: Short (0.8)",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 3361,
+          "damage": 276
+        }
+      ]
+    },
+    {
+      "name": "Goblin Demolisher",
+      "type": "Troop",
+      "rarity": "Rare",
+      "elixir": 4,
+      "hitSpeed": 1.2,
+      "targets": "Ground",
+      "flying": false,
+      "count": 1,
+      "attributes": {
+        "Cost": "4",
+        "Hit Speed": "1.2 sec",
+        "First Hit Speed": "0.5 sec",
+        "Speed": "Medium (60)",
+        "Deploy Time": "1 sec",
+        "Range": "5",
+        "Splash Radius": "1.5",
+        "Projectile Speed": "400",
+        "Target": "Ground",
+        "Count": "x1",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Rare"
+      },
+      "firstHitSpeed": 0.5,
+      "deployTime": "1 sec",
+      "speed": "Medium (60)",
+      "range": "5",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 1300,
+          "damage": 186
+        }
+      ]
+    },
+    {
+      "name": "Goblin Gang",
+      "type": "Troop",
+      "rarity": "Common",
+      "elixir": 3,
+      "hitSpeed": 1.1,
+      "targets": "Ground",
+      "flying": false,
+      "count": 3,
+      "attributes": {
+        "Hit Speed": "1.1 sec",
+        "First Hit Speed": "0.6 sec",
+        "Speed": "Very Fast (120)",
+        "Range": "Melee: Short (0.5)",
+        "Target": "Ground",
+        "Count": "x3"
+      },
+      "firstHitSpeed": 0.6,
+      "deployTime": null,
+      "speed": "Very Fast (120)",
+      "range": "Melee: Short (0.5)",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": "stab",
+          "hp": 202,
+          "damage": 120
+        },
+        {
+          "unit": "spear",
+          "hp": 133,
+          "damage": 81
+        }
+      ]
+    },
+    {
+      "name": "Goblin Giant",
+      "type": "Troop",
+      "rarity": "Epic",
+      "elixir": 6,
+      "hitSpeed": 1.5,
+      "targets": "Buildings",
+      "flying": false,
+      "count": 1,
+      "attributes": {
+        "Cost": "6",
+        "Hit Speed": "1.5 sec",
+        "First Hit Speed": "0.8 sec",
+        "Speed": "Medium (60)",
+        "Deploy Time": "1 sec",
+        "Range": "Melee: Medium (1.2)",
+        "Target": "Buildings",
+        "Count": "x1",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Epic"
+      },
+      "firstHitSpeed": 0.8,
+      "deployTime": "1 sec",
+      "speed": "Medium (60)",
+      "range": "Melee: Medium (1.2)",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": "giant",
+          "hp": 3022,
+          "damage": 176
+        },
+        {
+          "unit": "spear",
+          "hp": 133,
+          "damage": 81
+        }
+      ]
+    },
+    {
+      "name": "Goblin Machine",
+      "type": "Troop",
+      "rarity": "Legendary",
+      "elixir": 5,
+      "hitSpeed": 1.2,
+      "targets": "Ground",
+      "flying": false,
+      "count": 1,
+      "attributes": {
+        "Cost": "5",
+        "Hit Speed": "1.2 sec",
+        "First Hit Speed": "0.5 sec",
+        "Speed": "Medium (60)",
+        "Deploy Time": "1 sec",
+        "Range": "Melee: Medium (1.2)",
+        "Target": "Ground",
+        "Count": "x1",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Legendary"
+      },
+      "firstHitSpeed": 0.5,
+      "deployTime": "1 sec",
+      "speed": "Medium (60)",
+      "range": "Melee: Medium (1.2)",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 2150,
+          "damage": 212
+        }
+      ]
+    },
+    {
+      "name": "Goblins",
+      "type": "Troop",
+      "rarity": "Common",
+      "elixir": 2,
+      "hitSpeed": 1.1,
+      "targets": "Ground",
+      "flying": false,
+      "count": 4,
+      "attributes": {
+        "Cost": "2",
+        "Hit Speed": "1.1 sec",
+        "First Hit Speed": "0.6 sec",
+        "Speed": "Very Fast (120)",
+        "Deploy Time": "1 sec",
+        "Range": "Melee: Short (0.5)",
+        "Target": "Ground",
+        "Count": "x4",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Common"
+      },
+      "firstHitSpeed": 0.6,
+      "deployTime": "1 sec",
+      "speed": "Very Fast (120)",
+      "range": "Melee: Short (0.5)",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 202,
+          "damage": 120
+        }
+      ]
+    },
+    {
+      "name": "Goblinstein",
+      "type": "Troop",
+      "rarity": "Champion",
+      "elixir": 5,
+      "hitSpeed": 1.8,
+      "targets": "Air & Ground",
+      "flying": false,
+      "count": 1,
+      "attributes": {
+        "Hit Speed": "1.8 sec",
+        "First Hit Speed": "0.5 sec",
+        "Speed": "Medium (60)",
+        "Stun Duration": "0.5 sec",
+        "Range": "5.5",
+        "Target": "Air & Ground",
+        "Count": "x1",
+        "Transport": "Ground"
+      },
+      "firstHitSpeed": 0.5,
+      "deployTime": null,
+      "speed": "Medium (60)",
+      "range": "5.5",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 721,
+          "damage": 92
+        },
+        {
+          "unit": "monster",
+          "hp": 2393,
+          "damage": 128
+        }
+      ]
+    },
+    {
+      "name": "Golden Knight",
+      "type": "Troop",
+      "rarity": "Champion",
+      "elixir": 4,
+      "hitSpeed": 0.9,
+      "targets": "Ground",
+      "flying": false,
+      "count": 1,
+      "attributes": {
+        "Cost": "4",
+        "Hit Speed": "0.9 sec",
+        "First Hit Speed": "0.2 sec",
+        "Speed": "Medium (60)",
+        "Deploy Time": "1 sec",
+        "Range": "Melee: Medium (1.2)",
+        "Target": "Ground",
+        "Count": "x1",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Champion"
+      },
+      "firstHitSpeed": 0.2,
+      "deployTime": "1 sec",
+      "speed": "Medium (60)",
+      "range": "Melee: Medium (1.2)",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 1799,
+          "damage": 161
+        }
+      ]
+    },
+    {
+      "name": "Golem",
+      "type": "Troop",
+      "rarity": "Epic",
+      "elixir": 8,
+      "hitSpeed": 2.5,
+      "targets": "Buildings",
+      "flying": false,
+      "count": 1,
+      "attributes": {
+        "Cost": "8",
+        "Hit Speed": "2.5 sec",
+        "First Hit Speed": "1 sec",
+        "Speed": "Slow (45)",
+        "Deploy Time": "3 sec",
+        "Range": "Melee: Short (0.75)",
+        "Death Damage Splash Radius": "2",
+        "Target": "Buildings",
+        "Count": "x1",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Epic"
+      },
+      "firstHitSpeed": 1,
+      "deployTime": "3 sec",
+      "speed": "Slow (45)",
+      "range": "Melee: Short (0.75)",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": "golem",
+          "hp": 5120,
+          "damage": 312
+        },
+        {
+          "unit": "mite",
+          "hp": 1039,
+          "damage": 84
+        }
+      ]
+    },
+    {
+      "name": "Guards",
+      "type": "Troop",
+      "rarity": "Epic",
+      "elixir": 3,
+      "hitSpeed": 1,
+      "targets": "Ground",
+      "flying": false,
+      "count": 3,
+      "attributes": {
+        "Cost": "3",
+        "Hit Speed": "1 sec",
+        "First Hit Speed": "0.5 sec",
+        "Speed": "Fast (90)",
+        "Deploy Time": "1 sec",
+        "Range": "Melee: Long (1.6)",
+        "Target": "Ground",
+        "Count": "x3",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Epic"
+      },
+      "firstHitSpeed": 0.5,
+      "deployTime": "1 sec",
+      "speed": "Fast (90)",
+      "range": "Melee: Long (1.6)",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 81,
+          "damage": 117
+        }
+      ]
+    },
+    {
+      "name": "Heal Spirit",
+      "type": "Troop",
+      "rarity": "Rare",
+      "elixir": 1,
+      "hitSpeed": null,
+      "targets": "Air & Ground",
+      "flying": false,
+      "count": null,
+      "attributes": {
+        "Cost": "1",
+        "Speed": "Very Fast (120)",
+        "Deploy Time": "1 sec",
+        "Range": "2.5",
+        "Splash Radius": "1.5",
+        "Target": "Air & Ground",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Rare"
+      },
+      "firstHitSpeed": null,
+      "deployTime": "1 sec",
+      "speed": "Very Fast (120)",
+      "range": "2.5",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 230,
+          "damage": 110
+        }
+      ]
+    },
+    {
+      "name": "Hog Rider",
+      "type": "Troop",
+      "rarity": "Rare",
+      "elixir": 4,
+      "hitSpeed": 1.6,
+      "targets": "Buildings",
+      "flying": false,
+      "count": 1,
+      "attributes": {
+        "Cost": "4",
+        "Hit Speed": "1.6 sec",
+        "First Hit Speed": "0.6 sec",
+        "Speed": "Very Fast (120)",
+        "Deploy Time": "1 sec",
+        "Range": "Melee: Short (0.8)",
+        "Target": "Buildings",
+        "Count": "x1",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Rare"
+      },
+      "firstHitSpeed": 0.6,
+      "deployTime": "1 sec",
+      "speed": "Very Fast (120)",
+      "range": "Melee: Short (0.8)",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 1697,
+          "damage": 317
+        }
+      ]
+    },
+    {
+      "name": "Hunter",
+      "type": "Troop",
+      "rarity": "Epic",
+      "elixir": 4,
+      "hitSpeed": 2.2,
+      "targets": "Air & Ground",
+      "flying": false,
+      "count": 1,
+      "attributes": {
+        "Cost": "4",
+        "Hit Speed": "2.2 sec",
+        "First Hit Speed": "0.7 sec",
+        "Speed": "Medium (60)",
+        "Deploy Time": "1 sec",
+        "Range": "4",
+        "Projectile Range": "6.5",
+        "Projectile Speed": "550",
+        "Target": "Air & Ground",
+        "Count": "x1",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Epic"
+      },
+      "firstHitSpeed": 0.7,
+      "deployTime": "1 sec",
+      "speed": "Medium (60)",
+      "range": "4",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 885,
+          "damage": 84
+        }
+      ]
+    },
+    {
+      "name": "Ice Golem",
+      "type": "Troop",
+      "rarity": "Rare",
+      "elixir": 2,
+      "hitSpeed": 2.5,
+      "targets": "Buildings",
+      "flying": false,
+      "count": 1,
+      "attributes": {
+        "Cost": "2",
+        "Hit Speed": "2.5 sec",
+        "First Hit Speed": "1 sec",
+        "Speed": "Slow (45)",
+        "Deploy Time": "1 sec",
+        "Range": "Melee: Short (0.75)",
+        "Target": "Buildings",
+        "Count": "x1",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Rare"
+      },
+      "firstHitSpeed": 1,
+      "deployTime": "1 sec",
+      "speed": "Slow (45)",
+      "range": "Melee: Short (0.75)",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 1315,
+          "damage": 84
+        }
+      ]
+    },
+    {
+      "name": "Ice Spirit",
+      "type": "Troop",
+      "rarity": "Common",
+      "elixir": 1,
+      "hitSpeed": null,
+      "targets": "Air & Ground",
+      "flying": false,
+      "count": null,
+      "attributes": {
+        "Cost": "1",
+        "Speed": "Very Fast (120)",
+        "Deploy Time": "1 sec",
+        "Range": "2.5",
+        "Splash Radius": "1.5",
+        "Target": "Air & Ground",
+        "Freeze Duration": "1.1 sec",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Common"
+      },
+      "firstHitSpeed": null,
+      "deployTime": "1 sec",
+      "speed": "Very Fast (120)",
+      "range": "2.5",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 230,
+          "damage": 110
+        }
+      ]
+    },
+    {
+      "name": "Ice Wizard",
+      "type": "Troop",
+      "rarity": "Legendary",
+      "elixir": 3,
+      "hitSpeed": 1.7,
+      "targets": "Air & Ground",
+      "flying": false,
+      "count": 1,
+      "attributes": {
+        "Cost": "3",
+        "Hit Speed": "1.7 sec",
+        "First Hit Speed": "0.5 sec",
+        "Slow Duration": "2.5 sec",
+        "Slowdown": "-30%",
+        "Speed": "Medium (60)",
+        "Deploy Time": "1 sec",
+        "Range": "5.5",
+        "Splash Radius": "1.5",
+        "Projectile Speed": "700",
+        "Target": "Air & Ground",
+        "Count": "x1",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Legendary"
+      },
+      "firstHitSpeed": 0.5,
+      "deployTime": "1 sec",
+      "speed": "Medium (60)",
+      "range": "5.5",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 688,
+          "damage": 89
+        }
+      ]
+    },
+    {
+      "name": "Inferno Dragon",
+      "type": "Troop",
+      "rarity": "Legendary",
+      "elixir": 4,
+      "hitSpeed": 0.4,
+      "targets": "Air & Ground",
+      "flying": true,
+      "count": 1,
+      "attributes": {
+        "Cost": "4",
+        "Hit Speed": "0.4 sec",
+        "Speed": "Medium (60)",
+        "Deploy Time": "1 sec",
+        "Range": "3.5",
+        "Target": "Air & Ground",
+        "Count": "x1",
+        "Transport": "Air",
+        "Type": "Troop",
+        "Rarity": "Legendary"
+      },
+      "firstHitSpeed": null,
+      "deployTime": "1 sec",
+      "speed": "Medium (60)",
+      "range": "3.5",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 1295,
+          "damage": null
+        }
+      ]
+    },
+    {
+      "name": "Knight",
+      "type": "Troop",
+      "rarity": "Common",
+      "elixir": 3,
+      "hitSpeed": 1.2,
+      "targets": "Ground",
+      "flying": false,
+      "count": 1,
+      "attributes": {
+        "Cost": "3",
+        "Hit Speed": "1.2 sec",
+        "First Hit Speed": "0.5 sec",
+        "Speed": "Medium (60)",
+        "Deploy Time": "1 sec",
+        "Range": "Melee: Medium (1.2)",
+        "Target": "Ground",
+        "Count": "x1",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Common"
+      },
+      "firstHitSpeed": 0.5,
+      "deployTime": "1 sec",
+      "speed": "Medium (60)",
+      "range": "Melee: Medium (1.2)",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 1766,
+          "damage": 202
+        }
+      ]
+    },
+    {
+      "name": "Lava Hound",
+      "type": "Troop",
+      "rarity": "Legendary",
+      "elixir": 7,
+      "hitSpeed": 1.3,
+      "targets": "Buildings",
+      "flying": true,
+      "count": 1,
+      "attributes": {
+        "Cost": "7",
+        "Hit Speed": "1.3 sec",
+        "First Hit Speed": "1 sec",
+        "Speed": "Slow (45)",
+        "Deploy Time": "1 sec",
+        "Range": "3.5",
+        "Projectile Speed": "400",
+        "Target": "Buildings",
+        "Count": "x1",
+        "Transport": "Air",
+        "Type": "Troop",
+        "Rarity": "Legendary"
+      },
+      "firstHitSpeed": 1,
+      "deployTime": "1 sec",
+      "speed": "Slow (45)",
+      "range": "3.5",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": "hound",
+          "hp": 3581,
+          "damage": 53
+        },
+        {
+          "unit": "pup",
+          "hp": 217,
+          "damage": 81
+        }
+      ]
+    },
+    {
+      "name": "Little Prince",
+      "type": "Troop",
+      "rarity": "Champion",
+      "elixir": 3,
+      "hitSpeed": null,
+      "targets": "Air & Ground",
+      "flying": false,
+      "count": 1,
+      "attributes": {
+        "Cost": "3",
+        "Hit Speed (Stage 1)": "1.2 sec",
+        "Hit Speed (Stage 2)": "0.6 sec",
+        "Hit Speed (Stage 3)": "0.4 sec",
+        "First Hit Speed": "0.4 sec",
+        "Speed": "Medium (60)",
+        "Deploy Time": "1 sec",
+        "Range": "5.5",
+        "Projectile Speed": "800",
+        "Target": "Air & Ground",
+        "Count": "x1",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Champion"
+      },
+      "firstHitSpeed": 0.4,
+      "deployTime": "1 sec",
+      "speed": "Medium (60)",
+      "range": "5.5",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 698,
+          "damage": 104
+        },
+        {
+          "unit": "guard",
+          "hp": 1600,
+          "damage": 217
+        }
+      ]
+    },
+    {
+      "name": "Lumberjack",
+      "type": "Troop",
+      "rarity": "Legendary",
+      "elixir": 4,
+      "hitSpeed": 0.8,
+      "targets": "Ground",
+      "flying": false,
+      "count": null,
+      "attributes": {
+        "Cost": "4",
+        "Hit Speed": "0.8 sec",
+        "First Hit Speed": "0.4 sec",
+        "Speed": "Very Fast (120)",
+        "Deploy Time": "1 sec",
+        "Range": "Melee: Short (0.7)",
+        "Target": "Ground",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Legendary"
+      },
+      "firstHitSpeed": 0.4,
+      "deployTime": "1 sec",
+      "speed": "Very Fast (120)",
+      "range": "Melee: Short (0.7)",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 1282,
+          "damage": 256
+        }
+      ]
+    },
+    {
+      "name": "Magic Archer",
+      "type": "Troop",
+      "rarity": "Legendary",
+      "elixir": 4,
+      "hitSpeed": 1.1,
+      "targets": "Air & Ground",
+      "flying": false,
+      "count": 1,
+      "attributes": {
+        "Cost": "4",
+        "Hit Speed": "1.1 sec",
+        "First Hit Speed": "0.7 sec",
+        "Speed": "Medium (60)",
+        "Deploy Time": "1 sec",
+        "Range": "7",
+        "Projectile Range": "11",
+        "Projectile Width": "0.5",
+        "Projectile Speed": "1000",
+        "Target": "Air & Ground",
+        "Count": "x1",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Legendary"
+      },
+      "firstHitSpeed": 0.7,
+      "deployTime": "1 sec",
+      "speed": "Medium (60)",
+      "range": "7",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 529,
+          "damage": 133
+        }
+      ]
+    },
+    {
+      "name": "Mega Knight",
+      "type": "Troop",
+      "rarity": "Legendary",
+      "elixir": 7,
+      "hitSpeed": 1.7,
+      "targets": "Ground",
+      "flying": false,
+      "count": 1,
+      "attributes": {
+        "Cost": "7",
+        "Hit Speed": "1.7 sec",
+        "First Hit Speed": "0.5 sec",
+        "Speed": "Medium (60)",
+        "Deploy Time": "1 sec",
+        "Range": "Melee: Medium (1.2)",
+        "Splash Radius": "1.3",
+        "Target": "Ground",
+        "Count": "x1",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Legendary"
+      },
+      "firstHitSpeed": 0.5,
+      "deployTime": "1 sec",
+      "speed": "Medium (60)",
+      "range": "Melee: Medium (1.2)",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 3993,
+          "damage": 268
+        }
+      ]
+    },
+    {
+      "name": "Mega Minion",
+      "type": "Troop",
+      "rarity": "Rare",
+      "elixir": 3,
+      "hitSpeed": 1.5,
+      "targets": "Air & Ground",
+      "flying": true,
+      "count": 1,
+      "attributes": {
+        "Cost": "3",
+        "Hit Speed": "1.5 sec",
+        "First Hit Speed": "0.4 sec",
+        "Speed": "Medium (60)",
+        "Deploy Time": "1 sec",
+        "Range": "Melee: Long (1.6)",
+        "Projectile Speed": "1000",
+        "Target": "Air & Ground",
+        "Count": "x1",
+        "Transport": "Air",
+        "Type": "Troop",
+        "Rarity": "Rare"
+      },
+      "firstHitSpeed": 0.4,
+      "deployTime": "1 sec",
+      "speed": "Medium (60)",
+      "range": "Melee: Long (1.6)",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 837,
+          "damage": 312
+        }
+      ]
+    },
+    {
+      "name": "Mighty Miner",
+      "type": "Troop",
+      "rarity": "Champion",
+      "elixir": 4,
+      "hitSpeed": 0.4,
+      "targets": "Ground",
+      "flying": false,
+      "count": 1,
+      "attributes": {
+        "Cost": "4",
+        "Hit Speed": "0.4 sec",
+        "Speed": "Medium (60)",
+        "Deploy Time": "1 sec",
+        "Range": "Melee: Long (1.6)",
+        "Target": "Ground",
+        "Count": "x1",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Champion"
+      },
+      "firstHitSpeed": null,
+      "deployTime": "1 sec",
+      "speed": "Medium (60)",
+      "range": "Melee: Long (1.6)",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 2250,
+          "damage": null
+        }
+      ]
+    },
+    {
+      "name": "Miner",
+      "type": "Troop",
+      "rarity": "Legendary",
+      "elixir": 3,
+      "hitSpeed": 1.3,
+      "targets": "Ground",
+      "flying": false,
+      "count": 1,
+      "attributes": {
+        "Cost": "3",
+        "Hit Speed": "1.3 sec",
+        "First Hit Speed": "0.5 sec",
+        "Speed": "Fast (90)",
+        "Deploy Time": "1 sec",
+        "Range": "Melee: Medium (1.2)",
+        "Target": "Ground",
+        "Count": "x1",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Legendary"
+      },
+      "firstHitSpeed": 0.5,
+      "deployTime": "1 sec",
+      "speed": "Fast (90)",
+      "range": "Melee: Medium (1.2)",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 1210,
+          "damage": 194
+        }
+      ]
+    },
+    {
+      "name": "Mini P.E.K.K.A.",
+      "type": "Troop",
+      "rarity": "Rare",
+      "elixir": 4,
+      "hitSpeed": 1.6,
+      "targets": "Ground",
+      "flying": false,
+      "count": 1,
+      "attributes": {
+        "Cost": "4",
+        "Hit Speed": "1.6 sec",
+        "First Hit Speed": "0.5 sec",
+        "Speed": "Fast (90)",
+        "Deploy Time": "1 sec",
+        "Range": "Melee: Short (0.8)",
+        "Target": "Ground",
+        "Count": "x1",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Rare"
+      },
+      "firstHitSpeed": 0.5,
+      "deployTime": "1 sec",
+      "speed": "Fast (90)",
+      "range": "Melee: Short (0.8)",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 1433,
+          "damage": 755
+        }
+      ]
+    },
+    {
+      "name": "Minion Horde",
+      "type": "Troop",
+      "rarity": "Common",
+      "elixir": 5,
+      "hitSpeed": 1.1,
+      "targets": "Air & Ground",
+      "flying": true,
+      "count": 6,
+      "attributes": {
+        "Cost": "5",
+        "Hit Speed": "1.1 sec",
+        "First Hit Speed": "0.5 sec",
+        "Speed": "Fast (90)",
+        "Deploy Time": "1 sec",
+        "Range": "2.5",
+        "Projectile Speed": "1000",
+        "Target": "Air & Ground",
+        "Count": "x6",
+        "Transport": "Air",
+        "Type": "Troop",
+        "Rarity": "Common"
+      },
+      "firstHitSpeed": 0.5,
+      "deployTime": "1 sec",
+      "speed": "Fast (90)",
+      "range": "2.5",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 230,
+          "damage": 107
+        }
+      ]
+    },
+    {
+      "name": "Minions",
+      "type": "Troop",
+      "rarity": "Common",
+      "elixir": 3,
+      "hitSpeed": 1.2,
+      "targets": "Air & Ground",
+      "flying": true,
+      "count": 3,
+      "attributes": {
+        "Cost": "3",
+        "Hit Speed": "1.2 sec",
+        "First Hit Speed": "0.5 sec",
+        "Speed": "Fast (90)",
+        "Deploy Time": "1 sec",
+        "Range": "2.5",
+        "Projectile Speed": "1000",
+        "Target": "Air & Ground",
+        "Count": "x3",
+        "Transport": "Air",
+        "Type": "Troop",
+        "Rarity": "Common"
+      },
+      "firstHitSpeed": 0.5,
+      "deployTime": "1 sec",
+      "speed": "Fast (90)",
+      "range": "2.5",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 230,
+          "damage": 107
+        }
+      ]
+    },
+    {
+      "name": "Monk",
+      "type": "Troop",
+      "rarity": "Champion",
+      "elixir": 5,
+      "hitSpeed": 0.8,
+      "targets": "Ground",
+      "flying": false,
+      "count": 1,
+      "attributes": {
+        "Cost": "5",
+        "Hit Speed": "0.8 sec",
+        "First Hit Speed": "0.2 sec",
+        "Speed": "Medium (60)",
+        "Deploy Time": "1 sec",
+        "Range": "Melee: Medium (1.2)",
+        "Target": "Ground",
+        "Count": "x1",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Champion"
+      },
+      "firstHitSpeed": 0.2,
+      "deployTime": "1 sec",
+      "speed": "Medium (60)",
+      "range": "Melee: Medium (1.2)",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 2214,
+          "damage": 140
+        }
+      ]
+    },
+    {
+      "name": "Mother Witch",
+      "type": "Troop",
+      "rarity": "Legendary",
+      "elixir": 4,
+      "hitSpeed": 1,
+      "targets": "Air & Ground",
+      "flying": false,
+      "count": 1,
+      "attributes": {
+        "Cost": "4",
+        "Hit Speed": "1 sec",
+        "First Hit Speed": "0.3 sec",
+        "Speed": "Medium (60)",
+        "Deploy Time": "1 sec",
+        "Curse Duration": "5 sec",
+        "Range": "5.5",
+        "Projectile Speed": "600",
+        "Target": "Air & Ground",
+        "Count": "x1",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Legendary"
+      },
+      "firstHitSpeed": 0.3,
+      "deployTime": "1 sec",
+      "speed": "Medium (60)",
+      "range": "5.5",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 529,
+          "damage": 133
+        },
+        {
+          "unit": "hog",
+          "hp": 629,
+          "damage": 53
+        }
+      ]
+    },
+    {
+      "name": "Musketeer",
+      "type": "Troop",
+      "rarity": "Rare",
+      "elixir": 4,
+      "hitSpeed": 1,
+      "targets": "Air & Ground",
+      "flying": false,
+      "count": 1,
+      "attributes": {
+        "Cost": "4",
+        "Hit Speed": "1 sec",
+        "First Hit Speed": "0.7 sec",
+        "Speed": "Medium (60)",
+        "Deploy Time": "1 sec",
+        "Range": "6",
+        "Projectile Speed": "1000",
+        "Target": "Air & Ground",
+        "Count": "x1",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Rare"
+      },
+      "firstHitSpeed": 0.7,
+      "deployTime": "1 sec",
+      "speed": "Medium (60)",
+      "range": "6",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 721,
+          "damage": 217
+        }
+      ]
+    },
+    {
+      "name": "Night Witch",
+      "type": "Troop",
+      "rarity": "Legendary",
+      "elixir": 4,
+      "hitSpeed": 1.3,
+      "targets": "Ground",
+      "flying": false,
+      "count": 1,
+      "attributes": {
+        "Cost": "4",
+        "Hit Speed": "1.3 sec",
+        "First Hit Speed": "0.75 sec",
+        "Speed": "Medium (60)",
+        "Deploy Time": "1 sec",
+        "Spawn Speed": "5 sec",
+        "Range": "Melee: Long (1.6)",
+        "Target": "Ground",
+        "Count": "x1",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Legendary"
+      },
+      "firstHitSpeed": 0.75,
+      "deployTime": "1 sec",
+      "speed": "Medium (60)",
+      "range": "Melee: Long (1.6)",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 906,
+          "damage": 314
+        },
+        {
+          "unit": "bat",
+          "hp": 81,
+          "damage": 81
+        }
+      ]
+    },
+    {
+      "name": "P.E.K.K.A.",
+      "type": "Troop",
+      "rarity": "Epic",
+      "elixir": 7,
+      "hitSpeed": 1.8,
+      "targets": "Ground",
+      "flying": false,
+      "count": 1,
+      "attributes": {
+        "Cost": "7",
+        "Hit Speed": "1.8 sec",
+        "First Hit Speed": "0.5 sec",
+        "Speed": "Slow (45)",
+        "Deploy Time": "1 sec",
+        "Range": "Melee: Medium (1.2)",
+        "Target": "Ground",
+        "Count": "x1",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Epic"
+      },
+      "firstHitSpeed": 0.5,
+      "deployTime": "1 sec",
+      "speed": "Slow (45)",
+      "range": "Melee: Medium (1.2)",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 3760,
+          "damage": 842
+        }
+      ]
+    },
+    {
+      "name": "Phoenix",
+      "type": "Troop",
+      "rarity": "Legendary",
+      "elixir": 4,
+      "hitSpeed": 1,
+      "targets": "Air & Ground",
+      "flying": true,
+      "count": 1,
+      "attributes": {
+        "Cost": "4",
+        "Hit Speed": "1 sec",
+        "First Hit Speed": "0.5 sec",
+        "Speed": "Medium (60)",
+        "Deploy Time": "1 sec",
+        "Spawn Speed": "3.8 sec",
+        "Range": "Melee: Long (1.6)",
+        "Death Damage Splash Radius": "1.5",
+        "Target": "Air & Ground",
+        "Count": "x1",
+        "Transport": "Air",
+        "Type": "Troop",
+        "Rarity": "Legendary"
+      },
+      "firstHitSpeed": 0.5,
+      "deployTime": "1 sec",
+      "speed": "Medium (60)",
+      "range": "Melee: Long (1.6)",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 1052,
+          "damage": 217
+        }
+      ]
+    },
+    {
+      "name": "Prince",
+      "type": "Troop",
+      "rarity": "Epic",
+      "elixir": 5,
+      "hitSpeed": 1.4,
+      "targets": "Ground",
+      "flying": false,
+      "count": 1,
+      "attributes": {
+        "Cost": "5",
+        "Hit Speed": "1.4 sec",
+        "First Hit Speed": "0.5 sec",
+        "Speed": "Medium (60)",
+        "Deploy Time": "1 sec",
+        "Range": "Melee: Long (1.6)",
+        "Target": "Ground",
+        "Count": "x1",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Epic"
+      },
+      "firstHitSpeed": 0.5,
+      "deployTime": "1 sec",
+      "speed": "Medium (60)",
+      "range": "Melee: Long (1.6)",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 1920,
+          "damage": 391
+        }
+      ]
+    },
+    {
+      "name": "Princess",
+      "type": "Troop",
+      "rarity": "Legendary",
+      "elixir": 3,
+      "hitSpeed": 3,
+      "targets": "Air & Ground",
+      "flying": false,
+      "count": 1,
+      "attributes": {
+        "Cost": "3",
+        "Hit Speed": "3 sec",
+        "First Hit Speed": "0.3 sec",
+        "Speed": "Medium (60)",
+        "Deploy Time": "1.2 sec",
+        "Range": "9",
+        "Splash Radius": "2",
+        "Projectile Speed": "600",
+        "Target": "Air & Ground",
+        "Count": "x1",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Legendary"
+      },
+      "firstHitSpeed": 0.3,
+      "deployTime": "1.2 sec",
+      "speed": "Medium (60)",
+      "range": "9",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 261,
+          "damage": 168
+        }
+      ]
+    },
+    {
+      "name": "Ram Rider",
+      "type": "Troop",
+      "rarity": "Legendary",
+      "elixir": 5,
+      "hitSpeed": 1.8,
+      "targets": "Buildings",
+      "flying": false,
+      "count": 1,
+      "attributes": {
+        "Cost": "5",
+        "Hit Speed": "1.8 sec",
+        "First Hit Speed": "0.6 sec",
+        "Speed": "Medium (60)",
+        "Deploy Time": "1 sec",
+        "Range": "Melee: Short (0.8)",
+        "Target": "Buildings",
+        "Count": "x1",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Legendary"
+      },
+      "firstHitSpeed": 0.6,
+      "deployTime": "1 sec",
+      "speed": "Medium (60)",
+      "range": "Melee: Short (0.8)",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 1697,
+          "damage": 250
+        }
+      ]
+    },
+    {
+      "name": "Rascals",
+      "type": "Troop",
+      "rarity": "Common",
+      "elixir": 5,
+      "hitSpeed": 1.5,
+      "targets": "Ground",
+      "flying": false,
+      "count": 1,
+      "attributes": {
+        "Hit Speed": "1.5 sec",
+        "First Hit Speed": "0.4 sec",
+        "Speed": "Medium (60)",
+        "Range": "Melee: Short (0.8)",
+        "Target": "Ground",
+        "Count": "x1",
+        "Transport": "Ground"
+      },
+      "firstHitSpeed": 0.4,
+      "deployTime": null,
+      "speed": "Medium (60)",
+      "range": "Melee: Short (0.8)",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": "boy",
+          "hp": 1940,
+          "damage": 204
+        },
+        {
+          "unit": "girl",
+          "hp": 261,
+          "damage": 125
+        }
+      ]
+    },
+    {
+      "name": "Royal Ghost",
+      "type": "Troop",
+      "rarity": "Legendary",
+      "elixir": 3,
+      "hitSpeed": 1.8,
+      "targets": "Ground",
+      "flying": false,
+      "count": 1,
+      "attributes": {
+        "Cost": "3",
+        "Hit Speed": "1.8 sec",
+        "First Hit Speed": "0.6 sec",
+        "Speed": "Fast (90)",
+        "Deploy Time": "1 sec",
+        "Invisibility Time": "2 sec",
+        "Range": "Melee: Medium (1.2)",
+        "Target": "Ground",
+        "Count": "x1",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Legendary"
+      },
+      "firstHitSpeed": 0.6,
+      "deployTime": "1 sec",
+      "speed": "Fast (90)",
+      "range": "Melee: Medium (1.2)",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 1210,
+          "damage": 261
+        }
+      ]
+    },
+    {
+      "name": "Royal Giant",
+      "type": "Troop",
+      "rarity": "Common",
+      "elixir": 6,
+      "hitSpeed": 1.7,
+      "targets": "Buildings",
+      "flying": false,
+      "count": 1,
+      "attributes": {
+        "Cost": "6",
+        "Hit Speed": "1.7 sec",
+        "First Hit Speed": "0.9 sec",
+        "Speed": "Slow (45)",
+        "Deploy Time": "1 sec",
+        "Range": "5",
+        "Projectile Speed": "1000",
+        "Target": "Buildings",
+        "Count": "x1",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Common"
+      },
+      "firstHitSpeed": 0.9,
+      "deployTime": "1 sec",
+      "speed": "Slow (45)",
+      "range": "5",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 3164,
+          "damage": 307
+        }
+      ]
+    },
+    {
+      "name": "Royal Hogs",
+      "type": "Troop",
+      "rarity": "Rare",
+      "elixir": 5,
+      "hitSpeed": 1.2,
+      "targets": "Buildings",
+      "flying": false,
+      "count": 4,
+      "attributes": {
+        "Cost": "5",
+        "Hit Speed": "1.2 sec",
+        "First Hit Speed": "0.4 sec",
+        "Speed": "Very Fast (120)",
+        "Deploy Time": "1 sec",
+        "Range": "Melee: Short (0.7)",
+        "Target": "Buildings",
+        "Count": "x4",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Rare"
+      },
+      "firstHitSpeed": 0.4,
+      "deployTime": "1 sec",
+      "speed": "Very Fast (120)",
+      "range": "Melee: Short (0.7)",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 837,
+          "damage": 74
+        }
+      ]
+    },
+    {
+      "name": "Royal Recruits",
+      "type": "Troop",
+      "rarity": "Common",
+      "elixir": 7,
+      "hitSpeed": 1.3,
+      "targets": "Ground",
+      "flying": false,
+      "count": 6,
+      "attributes": {
+        "Cost": "7",
+        "Hit Speed": "1.3 sec",
+        "First Hit Speed": "0.5 sec",
+        "Speed": "Medium (60)",
+        "Deploy Time": "1 sec",
+        "Range": "Melee: Long (1.6)",
+        "Target": "Ground",
+        "Count": "x6",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Common"
+      },
+      "firstHitSpeed": 0.5,
+      "deployTime": "1 sec",
+      "speed": "Medium (60)",
+      "range": "Melee: Long (1.6)",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 547,
+          "damage": 133
+        }
+      ]
+    },
+    {
+      "name": "Rune Giant",
+      "type": "Troop",
+      "rarity": "Epic",
+      "elixir": 4,
+      "hitSpeed": 1.5,
+      "targets": "Building",
+      "flying": false,
+      "count": 1,
+      "attributes": {
+        "Cost": "4",
+        "Hit Speed": "1.5 sec",
+        "First Hit Speed": "0.5 sec",
+        "Speed": "Medium (60)",
+        "Deploy Time": "1 sec",
+        "Range": "Melee: Medium (1.2)",
+        "Target": "Building",
+        "Count": "x1",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Epic"
+      },
+      "firstHitSpeed": 0.5,
+      "deployTime": "1 sec",
+      "speed": "Medium (60)",
+      "range": "Melee: Medium (1.2)",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 2662,
+          "damage": 120
+        }
+      ]
+    },
+    {
+      "name": "Skeleton Army",
+      "type": "Troop",
+      "rarity": "Epic",
+      "elixir": 3,
+      "hitSpeed": 1.1,
+      "targets": "Ground",
+      "flying": false,
+      "count": 15,
+      "attributes": {
+        "Cost": "3",
+        "Hit Speed": "1.1 sec",
+        "First Hit Speed": "0.5 sec",
+        "Speed": "Fast (90)",
+        "Deploy Time": "1 sec",
+        "Range": "Melee: Short (0.5)",
+        "Target": "Ground",
+        "Count": "x15",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Epic"
+      },
+      "firstHitSpeed": 0.5,
+      "deployTime": "1 sec",
+      "speed": "Fast (90)",
+      "range": "Melee: Short (0.5)",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 81,
+          "damage": 81
+        }
+      ]
+    },
+    {
+      "name": "Skeleton Barrel",
+      "type": "Troop",
+      "rarity": "Common",
+      "elixir": 3,
+      "hitSpeed": null,
+      "targets": "Buildings",
+      "flying": true,
+      "count": null,
+      "attributes": {
+        "Cost": "3",
+        "Speed": "Fast (90)",
+        "Range": "Melee: Short (0.35)",
+        "Deploy Time": "1 sec",
+        "Target": "Buildings",
+        "Transport": "Air",
+        "Type": "Troop",
+        "Rarity": "Common"
+      },
+      "firstHitSpeed": null,
+      "deployTime": "1 sec",
+      "speed": "Fast (90)",
+      "range": "Melee: Short (0.35)",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 532,
+          "damage": 81
+        },
+        {
+          "unit": "sk",
+          "hp": 81,
+          "damage": 81
+        }
+      ]
+    },
+    {
+      "name": "Skeleton Dragons",
+      "type": "Troop",
+      "rarity": "Common",
+      "elixir": 4,
+      "hitSpeed": 2,
+      "targets": "Air & Ground",
+      "flying": true,
+      "count": 2,
+      "attributes": {
+        "Cost": "4",
+        "Hit Speed": "2 sec",
+        "First Hit Speed": "0.4 sec",
+        "Speed": "Fast (90)",
+        "Deploy Time": "1 sec",
+        "Range": "3.5",
+        "Splash Radius": "1.5",
+        "Projectile Speed": "500",
+        "Target": "Air & Ground",
+        "Count": "x2",
+        "Transport": "Air",
+        "Type": "Troop",
+        "Rarity": "Common"
+      },
+      "firstHitSpeed": 0.4,
+      "deployTime": "1 sec",
+      "speed": "Fast (90)",
+      "range": "3.5",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 560,
+          "damage": 161
+        }
+      ]
+    },
+    {
+      "name": "Skeleton King",
+      "type": "Troop",
+      "rarity": "Champion",
+      "elixir": 4,
+      "hitSpeed": 1.6,
+      "targets": "Ground",
+      "flying": false,
+      "count": 1,
+      "attributes": {
+        "Cost": "4",
+        "Hit Speed": "1.6 sec",
+        "First Hit Speed": "0.3 sec",
+        "Speed": "Medium (60)",
+        "Deploy Time": "1 sec",
+        "Range": "Melee: Medium (1.2)",
+        "Splash Radius": "1.3",
+        "Target": "Ground",
+        "Count": "x1",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Champion"
+      },
+      "firstHitSpeed": 0.3,
+      "deployTime": "1 sec",
+      "speed": "Medium (60)",
+      "range": "Melee: Medium (1.2)",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 2298,
+          "damage": 204
+        }
+      ]
+    },
+    {
+      "name": "Skeletons",
+      "type": "Troop",
+      "rarity": "Common",
+      "elixir": 1,
+      "hitSpeed": 1.1,
+      "targets": "Ground",
+      "flying": false,
+      "count": 3,
+      "attributes": {
+        "Cost": "1",
+        "Hit Speed": "1.1 sec",
+        "First Hit Speed": "0.5 sec",
+        "Speed": "Fast (90)",
+        "Deploy Time": "1 sec",
+        "Range": "Melee: Short (0.5)",
+        "Target": "Ground",
+        "Count": "x3",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Common"
+      },
+      "firstHitSpeed": 0.5,
+      "deployTime": "1 sec",
+      "speed": "Fast (90)",
+      "range": "Melee: Short (0.5)",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 81,
+          "damage": 81
+        }
+      ]
+    },
+    {
+      "name": "Sparky",
+      "type": "Troop",
+      "rarity": "Legendary",
+      "elixir": 6,
+      "hitSpeed": 4,
+      "targets": "Ground",
+      "flying": false,
+      "count": 1,
+      "attributes": {
+        "Cost": "6",
+        "Hit Speed": "4 sec",
+        "First Hit Speed": "1 sec",
+        "Speed": "Slow (45)",
+        "Deploy Time": "1 sec",
+        "Range": "5",
+        "Splash Radius": "1.8",
+        "Projectile Speed": "1400",
+        "Target": "Ground",
+        "Count": "x1",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Legendary"
+      },
+      "firstHitSpeed": 1,
+      "deployTime": "1 sec",
+      "speed": "Slow (45)",
+      "range": "5",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 1451,
+          "damage": 1331
+        }
+      ]
+    },
+    {
+      "name": "Spear Goblins",
+      "type": "Troop",
+      "rarity": "Common",
+      "elixir": 2,
+      "hitSpeed": 1.7,
+      "targets": "Air & Ground",
+      "flying": false,
+      "count": 3,
+      "attributes": {
+        "Cost": "2",
+        "Hit Speed": "1.7 sec",
+        "First Hit Speed": "0.5 sec",
+        "Speed": "Very Fast (120)",
+        "Deploy Time": "1 sec",
+        "Range": "5",
+        "Projectile Speed": "500",
+        "Target": "Air & Ground",
+        "Count": "x3",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Common"
+      },
+      "firstHitSpeed": 0.5,
+      "deployTime": "1 sec",
+      "speed": "Very Fast (120)",
+      "range": "5",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 133,
+          "damage": 81
+        }
+      ]
+    },
+    {
+      "name": "Spirit Empress",
+      "type": "Troop",
+      "rarity": "Legendary",
+      "elixir": 6,
+      "hitSpeed": null,
+      "targets": null,
+      "flying": false,
+      "count": 1,
+      "attributes": {
+        "Deploy Time": "1 sec",
+        "Count": "1",
+        "Type": "Troop",
+        "Rarity": "Legendary"
+      },
+      "firstHitSpeed": null,
+      "deployTime": "1 sec",
+      "speed": null,
+      "range": null,
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 1121,
+          "damage": 309
+        }
+      ]
+    },
+    {
+      "name": "Suspicious Bush",
+      "type": "Troop",
+      "rarity": "Rare",
+      "elixir": 2,
+      "hitSpeed": null,
+      "targets": "Buildings",
+      "flying": false,
+      "count": 1,
+      "attributes": {
+        "Cost": "2",
+        "Speed": "Medium (60)",
+        "Deploy Time": "1 sec",
+        "Range": "Melee: Short (0.5)",
+        "Target": "Buildings",
+        "Count": "x1",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Rare"
+      },
+      "firstHitSpeed": null,
+      "deployTime": "1 sec",
+      "speed": "Medium (60)",
+      "range": "Melee: Short (0.5)",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": "bush",
+          "hp": 81,
+          "damage": 256
+        },
+        {
+          "unit": null,
+          "hp": 304,
+          "damage": 256
+        }
+      ]
+    },
+    {
+      "name": "Three Musketeers",
+      "type": "Troop",
+      "rarity": "Rare",
+      "elixir": 9,
+      "hitSpeed": 1.3,
+      "targets": null,
+      "flying": false,
+      "count": 3,
+      "attributes": {
+        "Cost": "9",
+        "Hit Speed": "1.3 sec",
+        "First Hit Speed": "0.7 sec",
+        "Speed": "Medium (60)",
+        "Deploy Time": "1 sec",
+        "Count": "x3",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Rare"
+      },
+      "firstHitSpeed": 0.7,
+      "deployTime": "1 sec",
+      "speed": "Medium (60)",
+      "range": null,
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 883,
+          "damage": null
+        }
+      ]
+    },
+    {
+      "name": "Valkyrie",
+      "type": "Troop",
+      "rarity": "Rare",
+      "elixir": 4,
+      "hitSpeed": 1.5,
+      "targets": "Ground",
+      "flying": false,
+      "count": 1,
+      "attributes": {
+        "Cost": "4",
+        "Hit Speed": "1.5 sec",
+        "First Hit Speed": "0.1 sec",
+        "Speed": "Medium (60)",
+        "Deploy Time": "1 sec",
+        "Range": "Melee: Medium (1.2)",
+        "Splash Radius": "2",
+        "Target": "Ground",
+        "Count": "x1",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Rare"
+      },
+      "firstHitSpeed": 0.1,
+      "deployTime": "1 sec",
+      "speed": "Medium (60)",
+      "range": "Melee: Medium (1.2)",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 1907,
+          "damage": 266
+        }
+      ]
+    },
+    {
+      "name": "Wall Breakers",
+      "type": "Troop",
+      "rarity": "Epic",
+      "elixir": 2,
+      "hitSpeed": null,
+      "targets": "Buildings",
+      "flying": false,
+      "count": 2,
+      "attributes": {
+        "Cost": "2",
+        "Speed": "Very Fast (120)",
+        "Deploy Time": "1 sec",
+        "Range": "Melee: Short (0.5)",
+        "Splash Radius": "1.5",
+        "Target": "Buildings",
+        "Count": "x2",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Epic"
+      },
+      "firstHitSpeed": null,
+      "deployTime": "1 sec",
+      "speed": "Very Fast (120)",
+      "range": "Melee: Short (0.5)",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 330,
+          "damage": 391
+        }
+      ]
+    },
+    {
+      "name": "Witch",
+      "type": "Troop",
+      "rarity": "Epic",
+      "elixir": 5,
+      "hitSpeed": 1.1,
+      "targets": "Air & Ground",
+      "flying": false,
+      "count": 1,
+      "attributes": {
+        "Cost": "5",
+        "Hit Speed": "1.1 sec",
+        "First Hit Speed": "0.7 sec",
+        "Speed": "Medium (60)",
+        "Deploy Time": "1 sec",
+        "Spawn Speed": "7 sec",
+        "Range": "5.5",
+        "Splash Radius": "1.5",
+        "Projectile Speed": "600",
+        "Target": "Air & Ground",
+        "Count": "x1",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Epic"
+      },
+      "firstHitSpeed": 0.7,
+      "deployTime": "1 sec",
+      "speed": "Medium (60)",
+      "range": "5.5",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 839,
+          "damage": 135
+        },
+        {
+          "unit": "skel",
+          "hp": 81,
+          "damage": 81
+        }
+      ]
+    },
+    {
+      "name": "Wizard",
+      "type": "Troop",
+      "rarity": "Rare",
+      "elixir": 5,
+      "hitSpeed": 1.4,
+      "targets": "Air & Ground",
+      "flying": false,
+      "count": 1,
+      "attributes": {
+        "Cost": "5",
+        "Hit Speed": "1.4 sec",
+        "First Hit Speed": "0.4 sec",
+        "Speed": "Medium (60)",
+        "Deploy Time": "1 sec",
+        "Range": "5.5",
+        "Splash Radius": "1.5",
+        "Projectile Speed": "600",
+        "Target": "Air & Ground",
+        "Count": "x1",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Rare"
+      },
+      "firstHitSpeed": 0.4,
+      "deployTime": "1 sec",
+      "speed": "Medium (60)",
+      "range": "5.5",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 755,
+          "damage": 281
+        }
+      ]
+    },
+    {
+      "name": "Zappies",
+      "type": "Troop",
+      "rarity": "Rare",
+      "elixir": 4,
+      "hitSpeed": 2.1,
+      "targets": "Air & Ground",
+      "flying": false,
+      "count": 3,
+      "attributes": {
+        "Cost": "4",
+        "Hit Speed": "2.1 sec",
+        "First Hit Speed": "0.8 sec",
+        "Stun Duration": "0.5 sec",
+        "Speed": "Medium (60)",
+        "Deploy Time": "1 sec",
+        "Range": "4.5",
+        "Target": "Air & Ground",
+        "Count": "x3",
+        "Transport": "Ground",
+        "Type": "Troop",
+        "Rarity": "Rare"
+      },
+      "firstHitSpeed": 0.8,
+      "deployTime": "1 sec",
+      "speed": "Medium (60)",
+      "range": "4.5",
+      "lifetime": null,
+      "units": [
+        {
+          "unit": null,
+          "hp": 529,
+          "damage": 117
+        }
+      ]
+    },
+    {
+      "name": "Barbarian Hut",
+      "type": "Building",
+      "rarity": "Rare",
+      "elixir": 6,
+      "hitSpeed": null,
+      "targets": null,
+      "flying": false,
+      "count": null,
+      "attributes": {
+        "Cost": "6",
+        "Spawn Speed": "15 sec",
+        "Deploy Time": "1 sec",
+        "Lifetime": "30 sec",
+        "Type": "Building",
+        "Rarity": "Rare"
+      },
+      "firstHitSpeed": null,
+      "deployTime": "1 sec",
+      "speed": null,
+      "range": null,
+      "lifetime": "30 sec",
+      "units": [
+        {
+          "unit": "hut",
+          "hp": 1164,
+          "damage": 192
+        },
+        {
+          "unit": null,
+          "hp": 670,
+          "damage": 192
+        }
+      ]
+    },
+    {
+      "name": "Bomb Tower",
+      "type": "Building",
+      "rarity": "Rare",
+      "elixir": 4,
+      "hitSpeed": 1.8,
+      "targets": "Ground",
+      "flying": false,
+      "count": null,
+      "attributes": {
+        "Cost": "4",
+        "Hit Speed": "1.8 sec",
+        "First Hit Speed": "0.5 sec",
+        "Deploy Time": "1 sec",
+        "Lifetime": "30 sec",
+        "Range": "6",
+        "Splash Radius": "1.5",
+        "Projectile Speed": "500",
+        "Target": "Ground",
+        "Type": "Building",
+        "Rarity": "Rare"
+      },
+      "firstHitSpeed": 0.5,
+      "deployTime": "1 sec",
+      "speed": null,
+      "range": "6",
+      "lifetime": "30 sec",
+      "units": [
+        {
+          "unit": null,
+          "hp": 1356,
+          "damage": 222
+        }
+      ]
+    },
+    {
+      "name": "Cannon",
+      "type": "Building",
+      "rarity": "Common",
+      "elixir": 3,
+      "hitSpeed": 1,
+      "targets": "Ground",
+      "flying": false,
+      "count": null,
+      "attributes": {
+        "Cost": "3",
+        "Hit Speed": "1 sec",
+        "First Hit Speed": "1 sec",
+        "Deploy Time": "1 sec",
+        "Lifetime": "30 sec",
+        "Range": "5.5",
+        "Projectile Speed": "1000",
+        "Target": "Ground",
+        "Type": "Building",
+        "Rarity": "Common"
+      },
+      "firstHitSpeed": 1,
+      "deployTime": "1 sec",
+      "speed": null,
+      "range": "5.5",
+      "lifetime": "30 sec",
+      "units": [
+        {
+          "unit": null,
+          "hp": 824,
+          "damage": 212
+        }
+      ]
+    },
+    {
+      "name": "Elixir Collector",
+      "type": "Building",
+      "rarity": "Rare",
+      "elixir": 6,
+      "hitSpeed": null,
+      "targets": null,
+      "flying": false,
+      "count": null,
+      "attributes": {
+        "Cost": "6",
+        "Production Speed": "13 sec",
+        "Deploy Time": "1 sec",
+        "Lifetime": "1 min 33 sec",
+        "Type": "Building",
+        "Rarity": "Rare"
+      },
+      "firstHitSpeed": null,
+      "deployTime": "1 sec",
+      "speed": null,
+      "range": null,
+      "lifetime": "1 min 33 sec",
+      "units": [
+        {
+          "unit": null,
+          "hp": 1070,
+          "damage": null
+        }
+      ]
+    },
+    {
+      "name": "Goblin Cage",
+      "type": "Building",
+      "rarity": "Rare",
+      "elixir": 4,
+      "hitSpeed": null,
+      "targets": null,
+      "flying": false,
+      "count": null,
+      "attributes": {
+        "Cost": "4",
+        "Deploy Time": "1 sec",
+        "Lifetime": "20 sec",
+        "Type": "Building",
+        "Rarity": "Rare"
+      },
+      "firstHitSpeed": null,
+      "deployTime": "1 sec",
+      "speed": null,
+      "range": null,
+      "lifetime": "20 sec",
+      "units": [
+        {
+          "unit": "cage",
+          "hp": 780,
+          "damage": 337
+        },
+        {
+          "unit": null,
+          "hp": 1080,
+          "damage": 337
+        }
+      ]
+    },
+    {
+      "name": "Goblin Drill",
+      "type": "Building",
+      "rarity": "Epic",
+      "elixir": 4,
+      "hitSpeed": null,
+      "targets": null,
+      "flying": false,
+      "count": null,
+      "attributes": {
+        "Cost": "4",
+        "Spawn Speed": "3 sec",
+        "Deploy Time": "1 sec",
+        "Lifetime": "10 sec",
+        "Type": "Building",
+        "Rarity": "Epic"
+      },
+      "firstHitSpeed": null,
+      "deployTime": "1 sec",
+      "speed": null,
+      "range": null,
+      "lifetime": "10 sec",
+      "units": [
+        {
+          "unit": "drill",
+          "hp": 1313,
+          "damage": 120
+        },
+        {
+          "unit": null,
+          "hp": 202,
+          "damage": 120
+        }
+      ]
+    },
+    {
+      "name": "Goblin Hut",
+      "type": "Building",
+      "rarity": "Rare",
+      "elixir": 4,
+      "hitSpeed": null,
+      "targets": null,
+      "flying": false,
+      "count": null,
+      "attributes": {
+        "Cost": "4",
+        "Spawn Speed": "2.2 sec",
+        "Spawn Delay": "0.5 sec",
+        "Spawn Range": "6",
+        "Deploy Time": "1 sec",
+        "Lifetime": "30 sec",
+        "Type": "Building",
+        "Rarity": "Rare"
+      },
+      "firstHitSpeed": null,
+      "deployTime": "1 sec",
+      "speed": null,
+      "range": null,
+      "lifetime": "30 sec",
+      "units": [
+        {
+          "unit": "hut",
+          "hp": 1228,
+          "damage": 81
+        },
+        {
+          "unit": null,
+          "hp": 133,
+          "damage": 81
+        }
+      ]
+    },
+    {
+      "name": "Inferno Tower",
+      "type": "Building",
+      "rarity": "Rare",
+      "elixir": 5,
+      "hitSpeed": null,
+      "targets": null,
+      "flying": false,
+      "count": null,
+      "attributes": {},
+      "units": [
+        {
+          "unit": null,
+          "hp": 1748,
+          "damage": null
+        }
+      ]
+    },
+    {
+      "name": "Mortar",
+      "type": "Building",
+      "rarity": "Common",
+      "elixir": 4,
+      "hitSpeed": 5,
+      "targets": "Ground",
+      "flying": false,
+      "count": null,
+      "attributes": {
+        "Cost": "4",
+        "Hit Speed": "5 sec",
+        "First Hit Speed": "1 sec",
+        "Deploy Time": "3.5 sec",
+        "Lifetime": "30 sec",
+        "Range": "3.5-11.5",
+        "Splash Radius": "2",
+        "Projectile Speed": "300",
+        "Target": "Ground",
+        "Type": "Building",
+        "Rarity": "Common"
+      },
+      "firstHitSpeed": 1,
+      "deployTime": "3.5 sec",
+      "speed": null,
+      "range": "3.5-11.5",
+      "lifetime": "30 sec",
+      "units": [
+        {
+          "unit": null,
+          "hp": 1369,
+          "damage": 266
+        }
+      ]
+    },
+    {
+      "name": "Tesla",
+      "type": "Building",
+      "rarity": "Common",
+      "elixir": 4,
+      "hitSpeed": 1.1,
+      "targets": "Air & Ground",
+      "flying": false,
+      "count": null,
+      "attributes": {
+        "Cost": "4",
+        "Hit Speed": "1.1 sec",
+        "First Hit Speed": "0.5 sec",
+        "Deploy Time": "1 sec",
+        "Lifetime": "25 sec",
+        "Range": "5.5",
+        "Target": "Air & Ground",
+        "Type": "Building",
+        "Rarity": "Common"
+      },
+      "firstHitSpeed": 0.5,
+      "deployTime": "1 sec",
+      "speed": null,
+      "range": "5.5",
+      "lifetime": "25 sec",
+      "units": [
+        {
+          "unit": null,
+          "hp": 1152,
+          "damage": 220
+        }
+      ]
+    },
+    {
+      "name": "Tombstone",
+      "type": "Building",
+      "rarity": "Rare",
+      "elixir": 3,
+      "hitSpeed": null,
+      "targets": null,
+      "flying": false,
+      "count": null,
+      "attributes": {
+        "Cost": "3",
+        "Spawn Speed": "4 sec",
+        "Deploy Time": "1 sec",
+        "Lifetime": "30 sec",
+        "Type": "Building",
+        "Rarity": "Rare"
+      },
+      "firstHitSpeed": null,
+      "deployTime": "1 sec",
+      "speed": null,
+      "range": null,
+      "lifetime": "30 sec",
+      "units": [
+        {
+          "unit": "tomb",
+          "hp": 529,
+          "damage": 81
+        },
+        {
+          "unit": null,
+          "hp": 81,
+          "damage": 81
+        }
+      ]
+    },
+    {
+      "name": "X-Bow",
+      "type": "Building",
+      "rarity": "Epic",
+      "elixir": 6,
+      "hitSpeed": 0.3,
+      "targets": "Ground",
+      "flying": false,
+      "count": null,
+      "attributes": {
+        "Cost": "6",
+        "Hit Speed": "0.3 sec",
+        "First Hit Speed": "0.3 sec",
+        "Deploy Time": "3.5 sec",
+        "Lifetime": "30 sec",
+        "Range": "11.5",
+        "Target": "Ground",
+        "Type": "Building",
+        "Rarity": "Epic"
+      },
+      "firstHitSpeed": 0.3,
+      "deployTime": "3.5 sec",
+      "speed": null,
+      "range": "11.5",
+      "lifetime": "30 sec",
+      "units": [
+        {
+          "unit": null,
+          "hp": 1600,
+          "damage": 43
+        }
+      ]
+    }
+  ]
+}

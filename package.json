@@ -1,0 +1,27 @@
+{
+  "name": "cr-chatbot",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "fetch-cards": "node scripts/fetch-cards.mjs",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@upstash/redis": "^1.38.0",
+    "next": "14.2.5",
+    "next-auth": "^5.0.0-beta.32",
+    "posthog-js": "^1.406.2",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "optionalDependencies": {
+    "@upstash/ratelimit": "^2.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "20.14.0",
+    "@types/react": "18.3.3",
+    "typescript": "5.5.3"
+  }
+}
