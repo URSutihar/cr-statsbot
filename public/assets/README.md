@@ -25,5 +25,13 @@ or modifying logos**.
 3. For real card icons, add `public/assets/cards/<CardName>.png` and reference by
    name — the chat's future rich-card chips will pick them up.
 
-Nothing else needs to change; every image is referenced through the `ASSET`
-map at the top of `app/page.tsx`.
+Images are referenced by path from `app/page.tsx` and `app/app/page.tsx`
+(see the `APP_ICON` constant and `/assets/img/...` paths).
+
+## Provenance of `img/`
+
+The PNGs in `img/` (mascot, character art, logo, badge, card frame, chat
+background) are exports from the official Supercell fan kit
+(https://fankit.supercell.com), used under the Fan Content Policy: non-commercial
+fan content, required "unofficial / not endorsed" disclaimer shown throughout the
+app, logos unmodified, no endorsement implied.

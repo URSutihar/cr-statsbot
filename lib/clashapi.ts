@@ -52,7 +52,72 @@ export type PlayerProfile = {
   favoriteCard: string | null; deck: { name: string; level: number; maxLevel: number }[];
 };
 
-/* eslint-disable @typescript-eslint/no-explicit-any */
+// The CR API reports card `level` on a per-rarity COMPRESSED scale where `level === maxLevel`
+// means the card is maxed. Commons have the largest maxLevel (the global cap), so a card's
+// real king-level-scale level is `level + (globalMax - maxLevel)`. Without this, a maxed
+// Legendary (maxLevel 9) reads as "level 9" instead of the true 15/16. Confirmed against the
+// API on non-maxed cards (Musketeer 9/14→11, Witch 6/11→11, Golden Knight 3/6→13). globalMax
+// is derived from the data so it auto-adapts when Supercell raises the level cap.
+export const realLevel = (level: number, maxLevel: number, globalMax: number) => {
+  const r = Number(level) + (globalMax - Number(maxLevel));
+  return Number.isFinite(r) ? r : Number(level);
+};
+
+function normalizeDeckLevels(deck: any[], globalMax?: number): { name: string; level: number; maxLevel: number }[] {
+  const gm = globalMax ?? deck.reduce((m, c) => Math.max(m, Number(c.maxLevel) || 0), 0);
+  return deck.map((c: any) => ({ name: c.name, level: realLevel(c.level, c.maxLevel, gm), maxLevel: gm || c.maxLevel }));
+}
+
+// Full card-collection view for a player: which cards are unlocked (with real levels), which
+// are still locked, which Evolutions they own, their Champions (the hero-class cards) and
+// Tower Troops. Uses the official /cards index as the canonical unlockable set. Note: Clash
+// Royale has no separate "hero" ownership — Champions and Tower Troops are the closest thing.
+export async function fetchPlayerCollection(tagInput: string) {
+  const tag = normalizeTag(tagInput);
+  if (!tag) throw new ClashError(400, "That doesn't look like a valid player tag.");
+  const [p, idx]: [any, any] = await Promise.all([crGet(`/players/${tagPath(tag)}`), crGet(`/cards`)]);
+
+  const owned: any[] = Array.isArray(p.cards) ? p.cards : [];
+  const support: any[] = Array.isArray(p.supportCards) ? p.supportCards : [];
+  const allCards: any[] = Array.isArray(idx?.items) ? idx.items : [];
+  const globalMax = Math.max(16, ...owned.map((c) => Number(c.maxLevel) || 0));
+
+  const ownedNames = new Set(owned.map((c) => c.name));
+  const locked = allCards.filter((c) => !ownedNames.has(c.name)).map((c) => c.name);
+
+  const cardLevels: Record<string, number> = {};
+  let maxed = 0;
+  const evolutionsOwned: string[] = [];
+  const evolutionsAvailableNotOwned: string[] = [];
+  const champions: { name: string; level: number }[] = [];
+  for (const c of owned) {
+    const lvl = realLevel(c.level, c.maxLevel, globalMax);
+    cardLevels[c.name] = lvl;
+    if (lvl >= globalMax) maxed++;
+    if (Number(c.evolutionLevel) >= 1) evolutionsOwned.push(c.name);
+    else if (Number(c.maxEvolutionLevel) >= 1) evolutionsAvailableNotOwned.push(c.name);
+    if (c.rarity === "champion") champions.push({ name: c.name, level: lvl });
+  }
+
+  return {
+    player: p.name,
+    tag: p.tag,
+    kingLevel: p.expLevel,
+    unlockedCount: owned.length,
+    totalCardsInGame: allCards.length,
+    lockedCount: locked.length,
+    lockedCards: locked,
+    maxedCount: maxed,
+    levelCap: globalMax,
+    championsOwned: champions,
+    towerTroopsOwned: support.map((c) => ({ name: c.name, level: realLevel(c.level, c.maxLevel, globalMax) })),
+    evolutionsOwned,
+    evolutionsAvailableNotOwned,
+    cardLevels,
+    note: "Levels are on the real 1-" + globalMax + " scale. Clash Royale has no separate 'hero' unlock — Champions (the hero-class cards) and Tower Troops shown above are the closest concept.",
+  };
+}
+
 export async function fetchPlayer(tagInput: string): Promise<PlayerProfile> {
   const tag = normalizeTag(tagInput);
   if (!tag) throw new ClashError(400, "That doesn't look like a valid player tag.");
@@ -62,9 +127,7 @@ export async function fetchPlayer(tagInput: string): Promise<PlayerProfile> {
     bestTrophies: p.bestTrophies, wins: p.wins, losses: p.losses,
     arena: p.arena?.name ?? null, clan: p.clan?.name ?? null,
     favoriteCard: p.currentFavouriteCard?.name ?? null,
-    deck: Array.isArray(p.currentDeck)
-      ? p.currentDeck.map((c: any) => ({ name: c.name, level: c.level, maxLevel: c.maxLevel }))
-      : [],
+    deck: Array.isArray(p.currentDeck) ? normalizeDeckLevels(p.currentDeck) : [],
   };
 }
 
@@ -88,6 +151,18 @@ function idSeg(v: unknown, label: string): string {
   return s;
 }
 
+// How many rows a list endpoint returns. The model sets `limit` per question (default 25),
+// clamped to a sane ceiling so payloads stay bounded — the 7 KB projection CAP is the
+// second guardrail. Non-list endpoints ignore it.
+const DEFAULT_LIMIT = 25;
+const MAX_LIMIT = 100;
+export function effectiveLimit(a: QueryArgs): number {
+  const n = Math.floor(Number(a.limit));
+  if (!Number.isFinite(n) || n <= 0) return DEFAULT_LIMIT;
+  return Math.min(n, MAX_LIMIT);
+}
+const lim = (a: QueryArgs) => effectiveLimit(a);
+
 // The full public surface. The model names an endpoint; we build the path.
 type Ep = { need?: "tag" | "name" | "seasonId" | "leaderboardId"; path: (a: QueryArgs) => string; note: string };
 export const ENDPOINTS: Record<string, Ep> = {
@@ -100,32 +175,32 @@ export const ENDPOINTS: Record<string, Ep> = {
   clan_war_log: { need: "tag", path: (a) => `/clans/${tagPath(reqTag(a.tag))}/warlog`, note: "items[] past wars with standings and participants." },
   clan_river_race: { need: "tag", path: (a) => `/clans/${tagPath(reqTag(a.tag))}/currentriverrace`, note: "state, clan{name,fame,repairPoints,participants[]}, clans[] standings, periodType." },
   clan_river_race_log: { need: "tag", path: (a) => `/clans/${tagPath(reqTag(a.tag))}/riverracelog`, note: "items[] past river races (seasonId, standings[])." },
-  clan_search: { need: "name", path: (a) => `/clans?name=${reqName(a.name)}&limit=15`, note: "items[]{tag,name,type,clanScore,badgeId,requiredTrophies,members,location}." },
+  clan_search: { need: "name", path: (a) => `/clans?name=${reqName(a.name)}&limit=${lim(a)}`, note: "items[]{tag,name,type,clanScore,badgeId,requiredTrophies,members,location}." },
   cards: { path: () => `/cards`, note: "items[]{name,id,maxLevel,elixirCost,rarity,iconUrls} — official card index (thin; use local card tools for combat stats)." },
   tournament: { need: "tag", path: (a) => `/tournaments/${tagPath(reqTag(a.tag))}`, note: "Tournament: name, status, capacity, maxCapacity, levelCap, createdTime, startedTime, membersList[]." },
-  tournament_search: { need: "name", path: (a) => `/tournaments?name=${reqName(a.name)}&limit=15`, note: "items[] open tournaments matching name." },
+  tournament_search: { need: "name", path: (a) => `/tournaments?name=${reqName(a.name)}&limit=${lim(a)}`, note: "items[] open tournaments matching name." },
   locations: { path: () => `/locations`, note: "items[]{id,name,isCountry,countryCode} — location ids for rankings." },
   location: { path: (a) => `/locations/${loc(a.locationId)}`, note: "Single location details (needs numeric locationId)." },
-  rankings_players: { path: (a) => `/locations/${loc(a.locationId)}/rankings/players?limit=25`, note: "items[]{rank,name,tag,expLevel,trophies,clan}. locationId must be 'global' or a COUNTRY id (region/continent ids 404). Global trophy board is often empty now — prefer pathoflegend_players for the current ranked ladder." },
-  rankings_clans: { path: (a) => `/locations/${loc(a.locationId)}/rankings/clans?limit=25`, note: "items[]{rank,name,tag,clanScore,members,location}." },
-  rankings_clanwars: { path: (a) => `/locations/${loc(a.locationId)}/rankings/clanwars?limit=25`, note: "items[] clan war leaderboard for a location." },
-  pathoflegend_players: { path: (a) => `/locations/${loc(a.locationId)}/pathoflegend/players?limit=25`, note: "Current Path of Legend (ranked) leaderboard. locationId must be 'global' (default) or a COUNTRY id — region/continent ids 404. items[]{rank,name,tag,expLevel,eloRating,clan{name}}." },
-  pathoflegend_season_rankings: { need: "seasonId", path: (a) => `/locations/global/pathoflegend/${idSeg(a.seasonId, "seasonId")}/rankings/players?limit=25`, note: "Top global Path of Legend players for a given season (needs seasonId)." },
+  rankings_players: { path: (a) => `/locations/${loc(a.locationId)}/rankings/players?limit=${lim(a)}`, note: "items[]{rank,name,tag,expLevel,trophies,clan}. locationId must be 'global' or a COUNTRY id (region/continent ids 404). Global trophy board is often empty now — prefer pathoflegend_players for the current ranked ladder." },
+  rankings_clans: { path: (a) => `/locations/${loc(a.locationId)}/rankings/clans?limit=${lim(a)}`, note: "items[]{rank,name,tag,clanScore,members,location}." },
+  rankings_clanwars: { path: (a) => `/locations/${loc(a.locationId)}/rankings/clanwars?limit=${lim(a)}`, note: "items[] clan war leaderboard for a location." },
+  pathoflegend_players: { path: (a) => `/locations/${loc(a.locationId)}/pathoflegend/players?limit=${lim(a)}`, note: "Current Path of Legend (ranked) leaderboard. locationId must be 'global' (default) or a COUNTRY id — region/continent ids 404. items[]{rank,name,tag,expLevel,eloRating,clan{name}}." },
+  pathoflegend_season_rankings: { need: "seasonId", path: (a) => `/locations/global/pathoflegend/${idSeg(a.seasonId, "seasonId")}/rankings/players?limit=${lim(a)}`, note: "Top global Path of Legend players for a given season (needs seasonId)." },
   seasons: { path: () => `/locations/global/seasons`, note: "items[]{id} — season ids like '2016-02'. Pass an id to season / season_rankings / pathoflegend_season_rankings." },
   seasons_v2: { path: () => `/locations/global/seasonsV2`, note: "items[]{code, uniqueId, endTime} — league seasons with more detail." },
   season: { need: "seasonId", path: (a) => `/locations/global/seasons/${idSeg(a.seasonId, "seasonId")}`, note: "A top-player league season (needs seasonId)." },
-  season_rankings: { need: "seasonId", path: (a) => `/locations/global/seasons/${idSeg(a.seasonId, "seasonId")}/rankings/players?limit=25`, note: "Top global player rankings for a season (needs seasonId)." },
+  season_rankings: { need: "seasonId", path: (a) => `/locations/global/seasons/${idSeg(a.seasonId, "seasonId")}/rankings/players?limit=${lim(a)}`, note: "Top global player rankings for a season (needs seasonId)." },
   global_tournament_rankings: { need: "tag", path: (a) => `/locations/global/rankings/tournaments/${tagPath(reqTag(a.tag))}`, note: "Global rankings for a specific global tournament (needs the tournament tag)." },
   global_tournaments: { path: () => `/globaltournaments`, note: "items[] currently running global tournaments." },
   events: { path: () => `/events`, note: "Current in-game events. Array → items[]{eventTag, title, description}." },
   leaderboards: { path: () => `/leaderboards`, note: "items[]{id (number), name (string|null)}. This response is small and complete — DO NOT re-discover; read the id you need directly, then call endpoint 'leaderboard' with leaderboardId=<that id>." },
-  leaderboard: { need: "leaderboardId", path: (a) => `/leaderboard/${idSeg(a.leaderboardId, "leaderboardId")}?limit=25`, note: "Players on a leaderboard (needs leaderboardId from the leaderboards list). items[]{rank, name, tag, score, clan{tag,name,badgeId}}." },
+  leaderboard: { need: "leaderboardId", path: (a) => `/leaderboard/${idSeg(a.leaderboardId, "leaderboardId")}?limit=${lim(a)}`, note: "Players on a leaderboard (needs leaderboardId from the leaderboards list). items[]{rank, name, tag, score, clan{tag,name,badgeId}}." },
 };
 
-export type QueryArgs = { endpoint?: string; tag?: unknown; name?: unknown; locationId?: unknown; seasonId?: unknown; leaderboardId?: unknown; fields?: unknown };
+export type QueryArgs = { endpoint?: string; tag?: unknown; name?: unknown; locationId?: unknown; seasonId?: unknown; leaderboardId?: unknown; fields?: unknown; limit?: unknown };
 
 /* --- dynamic projection: the model chooses which fields survive --- */
-function resolve(node: any, tokens: string[]): any {
+function resolve(node: any, tokens: string[], maxItems: number): any {
   if (tokens.length === 0) return node;
   const t = tokens[0];
   const rest = tokens.slice(1);
@@ -135,15 +210,17 @@ function resolve(node: any, tokens: string[]): any {
     const key = m[1];
     const arr = key ? node?.[key] : node;
     if (!Array.isArray(arr)) return undefined;
-    if (m[2] === "") return arr.slice(0, 25).map((el) => resolve(el, rest)); // wildcard
-    return resolve(arr[Number(m[2])], rest); // index
+    // Wildcard returns up to the caller's requested limit (was a fixed 25). Payload size is
+    // still bounded downstream by CAP, so a large limit can't produce a runaway response.
+    if (m[2] === "") return arr.slice(0, maxItems).map((el) => resolve(el, rest, maxItems));
+    return resolve(arr[Number(m[2])], rest, maxItems); // index
   }
-  return resolve(node?.[t], rest);
+  return resolve(node?.[t], rest, maxItems);
 }
 
-function pickFields(obj: any, paths: string[]) {
+function pickFields(obj: any, paths: string[], maxItems: number) {
   const out: Record<string, unknown> = {};
-  for (const p of paths.slice(0, 40)) out[p] = resolve(obj, p.split("."));
+  for (const p of paths.slice(0, 40)) out[p] = resolve(obj, p.split("."), maxItems);
   return out;
 }
 
@@ -167,6 +244,26 @@ function describe(node: any, prefix: string, depth: number, out: string[]) {
 
 const CAP = 7000;
 
+// Normalize the model-supplied `fields` into a clean string[] | null. Models sometimes send
+// a proper array, a JSON-array string ("[\"items[].name\"]"), or a comma-separated string
+// ("items[].name, badges[].name") — accept all three so a stray shape never breaks the call.
+export function coerceFields(raw: unknown): string[] | null {
+  let arr: unknown[] | null = null;
+  if (Array.isArray(raw)) {
+    arr = raw;
+  } else if (typeof raw === "string") {
+    const s = raw.trim();
+    if (!s) return null;
+    if (s.startsWith("[")) {
+      try { const p = JSON.parse(s); if (Array.isArray(p)) arr = p; } catch { /* fall through */ }
+    }
+    if (!arr) arr = s.split(",");
+  }
+  if (!arr) return null;
+  const out = arr.map((f) => (typeof f === "string" ? f.trim() : "")).filter(Boolean);
+  return out.length ? out : null;
+}
+
 // Single generic entry point the model calls for ANY Clash Royale API data.
 export async function clashQuery(args: QueryArgs) {
   const ep = typeof args.endpoint === "string" ? ENDPOINTS[args.endpoint] : undefined;
@@ -180,11 +277,16 @@ export async function clashQuery(args: QueryArgs) {
   let data = await crGet(path);
   if (Array.isArray(data)) data = { items: data }; // uniform: arrays live under items[]
 
-  const fields = Array.isArray(args.fields) ? (args.fields as unknown[]).filter((f) => typeof f === "string") as string[] : null;
+  const maxItems = effectiveLimit(args);
+  const fields = coerceFields(args.fields);
   if (fields && fields.length) {
-    const picked = pickFields(data, fields);
+    const picked = pickFields(data, fields, maxItems);
     const s = JSON.stringify(picked);
-    return s.length > CAP ? { _note: "Result truncated — ask for fewer fields.", data: JSON.parse(s.slice(0, CAP - 40) + "\"}") } : picked;
+    // Oversized: hand the model the truncated JSON as a string — don't re-parse it
+    // (a sliced JSON string is almost never valid JSON).
+    return s.length > CAP
+      ? { _note: "Result truncated — narrow the fields or lower `limit`, then re-call.", truncated_json: s.slice(0, CAP) }
+      : picked;
   }
 
   // No fields requested → return available paths + a small scalar preview so the model can drill in.
@@ -197,9 +299,8 @@ export async function clashQuery(args: QueryArgs) {
     else if (Array.isArray(v)) preview[k] = `[array of ${v.length}]`;
   }
   return {
-    _hint: "Re-call this tool with fields:[...] (dot paths, arrays use [] e.g. 'items[].name', 'badges[].name') to get exact values.",
+    _hint: `Re-call this tool with fields:[...] (dot paths, arrays use [] e.g. 'items[].name', 'badges[].name') to get exact values. For list endpoints, set 'limit' to how many rows you need (default ${DEFAULT_LIMIT}, max ${MAX_LIMIT}) — request only as many as the question needs.`,
     available_fields: available,
     preview,
   };
 }
-/* eslint-enable @typescript-eslint/no-explicit-any */

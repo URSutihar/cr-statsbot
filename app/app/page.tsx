@@ -1,8 +1,27 @@
 "use client";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useSession, signIn, signOut } from "next-auth/react";
+import ReactMarkdown from "react-markdown";
+import remarkGfm from "remark-gfm";
 import { PROVIDERS, type ProviderId } from "@/lib/providers";
 import { LINKS } from "@/lib/links";
+
+// Assistant replies are Markdown. Same strategy the major chat apps use: react-markdown +
+// remark-gfm (GitHub-Flavored Markdown) so tables, task lists, strikethrough and autolinks
+// render. react-markdown does NOT render raw HTML by default (no rehype-raw), so this stays
+// XSS-safe; links are forced to open safely in a new tab.
+function BotMarkdown({ text }: { text: string }) {
+  return (
+    <ReactMarkdown
+      remarkPlugins={[remarkGfm]}
+      components={{
+        a: ({ node, ...props }) => <a {...props} target="_blank" rel="noopener noreferrer" />,
+      }}
+    >
+      {text}
+    </ReactMarkdown>
+  );
+}
 
 const APP_NAME = "CR Statsbot";
 const APP_ICON = "/assets/img/logo.png";
@@ -210,6 +229,9 @@ function ChatApp(props: {
   const [navOpen, setNavOpen] = useState(false);
   const scrollRef = useRef<HTMLDivElement>(null);
   const taRef = useRef<HTMLTextAreaElement>(null);
+  // Tracks the active chat so an in-flight reply can't overwrite a chat the user has left.
+  const chatIdRef = useRef(chatId);
+  chatIdRef.current = chatId;
 
   const active = input.trim().length > 0 && !loading;
   const usingOwnKey = settings.enabled && settings.apiKey.trim().length > 0;
@@ -230,12 +252,12 @@ function ChatApp(props: {
     ta.style.height = "auto"; ta.style.height = Math.min(ta.scrollHeight, 180) + "px";
   }, [input]);
 
-  async function persist(msgs: Msg[]) {
+  async function persist(id: string, msgs: Msg[]) {
     if (!authed || msgs.length === 0) return;
     try {
       await fetch("/api/chats", {
         method: "POST", headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ chat: { id: chatId, title: msgs[0].content, messages: msgs } }),
+        body: JSON.stringify({ chat: { id, title: msgs[0].content, messages: msgs } }),
       });
       loadChatList();
     } catch {}
@@ -252,9 +274,16 @@ function ChatApp(props: {
   }
   async function removeChat(id: string, e: React.MouseEvent) {
     e.stopPropagation();
+    if (!window.confirm("Delete this chat? This can't be undone.")) return;
     setChats((c) => c.filter((x) => x.id !== id));
     try { await fetch(`/api/chats/${id}`, { method: "DELETE" }); } catch {}
     if (id === chatId) newChat();
+  }
+  async function removeAllChats() {
+    if (!window.confirm("Delete ALL saved chats from the server? This can't be undone.")) return;
+    setChats([]);
+    try { await fetch("/api/chats", { method: "DELETE" }); } catch {}
+    newChat();
   }
   function newChat() { setChatId(newId()); setMessages([]); setError(""); setNavOpen(false); }
 
@@ -262,6 +291,7 @@ function ChatApp(props: {
     const q = text.trim();
     if (!q || loading) return;
     setError("");
+    const idAtSend = chatId;
     const next: Msg[] = [...messages, { role: "user", content: q }];
     setMessages(next); setInput(""); setLoading(true);
     try {
@@ -276,10 +306,11 @@ function ChatApp(props: {
       const data = await res.json();
       if (!res.ok) throw new Error(data.error || "Request failed.");
       const done = [...next, { role: "assistant" as const, content: data.reply }];
-      setMessages(done);
-      persist(done);
+      persist(idAtSend, done); // save under the chat the question belonged to
+      // Only update the view if the user is still on that chat (didn't hit "New chat" / switch).
+      if (chatIdRef.current === idAtSend) setMessages(done);
     } catch (e) {
-      setError(e instanceof Error ? e.message : "Something went wrong.");
+      if (chatIdRef.current === idAtSend) setError(e instanceof Error ? e.message : "Something went wrong.");
     } finally {
       setLoading(false);
     }
@@ -315,9 +346,11 @@ function ChatApp(props: {
             <div className="sec-label">RECENT</div>
             <div className="reclist">
               {chats.map((c) => (
-                <div key={c.id} className={`recitem ${c.id === chatId ? "active" : ""}`} onClick={() => openChat(c.id)}>
-                  <span className="dot" /><span style={{ flex: 1, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>{c.title}</span>
-                  <span className="recdel" onClick={(e) => removeChat(c.id, e)} aria-label="Delete">×</span>
+                <div key={c.id} className={`recitem ${c.id === chatId ? "active" : ""}`}>
+                  <button className="recopen" onClick={() => openChat(c.id)}>
+                    <span className="dot" /><span style={{ flex: 1, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>{c.title}</span>
+                  </button>
+                  <button className="recdel" onClick={(e) => removeChat(c.id, e)} aria-label={`Delete chat: ${c.title}`}>×</button>
                 </div>
               ))}
             </div>
@@ -422,7 +455,7 @@ function ChatApp(props: {
           {messages.map((m, i) => m.role === "user" ? (
             <div key={i} className="row-user"><div className="bubble-user">{m.content}</div></div>
           ) : (
-            <div key={i} className="row-bot">{/* eslint-disable-next-line @next/next/no-img-element */}<img className="bot-av" src={APP_ICON} alt="" /><div className="bubble-bot">{m.content}</div></div>
+            <div key={i} className="row-bot">{/* eslint-disable-next-line @next/next/no-img-element */}<img className="bot-av" src={APP_ICON} alt="" /><div className="bubble-bot md"><BotMarkdown text={m.content} /></div></div>
           ))}
 
           {loading && (
@@ -450,11 +483,12 @@ function ChatApp(props: {
         <div className="disclaimer">
           Unofficial — not endorsed by Supercell. See the{" "}
           <a href="https://supercell.com/en/fan-content-policy/" target="_blank" rel="noopener noreferrer">Fan Content Policy</a>.
-          {" "}· Player data via the official Clash Royale API.
+          {" "}· Player data via the official Clash Royale API · Card stats from the{" "}
+          <a href="https://clashroyale.fandom.com" target="_blank" rel="noopener noreferrer">Clash Royale Wiki</a> (CC-BY-SA).
         </div>
       </main>
 
-      {settingsOpen && <SettingsModal initial={settings} onClose={closeSettings} onSave={onSaveSettings} />}
+      {settingsOpen && <SettingsModal initial={settings} onClose={closeSettings} onSave={onSaveSettings} authed={authed} onDeleteAll={() => { removeAllChats(); closeSettings(); }} />}
       {tagModal && <LinkTagModal onClose={closeTag} onAccount={onAccount} />}
     </div>
   );
@@ -491,7 +525,7 @@ function LinkTagModal({ onClose, onAccount }: { onClose: () => void; onAccount: 
 }
 
 /* ---------------- Settings modal ---------------- */
-function SettingsModal({ initial, onClose, onSave }: { initial: Settings; onClose: () => void; onSave: (s: Settings) => void }) {
+function SettingsModal({ initial, onClose, onSave, authed, onDeleteAll }: { initial: Settings; onClose: () => void; onSave: (s: Settings) => void; authed: boolean; onDeleteAll: () => void }) {
   const [draft, setDraft] = useState<Settings>(initial);
   const models = PROVIDERS[draft.provider].models as readonly string[];
   const modelValid = models.includes(draft.model) ? draft.model : models[0];
@@ -518,6 +552,11 @@ function SettingsModal({ initial, onClose, onSave }: { initial: Settings; onClos
           <div className="hint">{PROVIDERS[draft.provider].keyHint}</div>
         </div>
         <div className="privacy">🔒 Your key is stored only in this browser and sent directly with each request. Never saved on the server.</div>
+        {authed && (
+          <div className="privacy" style={{ marginTop: 8 }}>
+            🗑️ <button className="linklike" onClick={onDeleteAll}>Delete all my saved chats</button> — erases everything stored for your account.
+          </div>
+        )}
         <div className="modal-actions">
           {initial.enabled && <button className="btn-ghost" onClick={() => onSave({ ...DEFAULT_SETTINGS })}>Remove key</button>}
           <button className="btn-primary" onClick={apply}>{draft.apiKey.trim() ? "Save & use my key" : "Use free model"}</button>

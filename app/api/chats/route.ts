@@ -1,12 +1,17 @@
 import { NextRequest, NextResponse } from "next/server";
 import { auth } from "@/auth";
-import { listChats, saveChat, type Chat, type ChatMsg } from "@/lib/store";
+import { checkRateLimit } from "@/lib/ratelimit";
+import { listChats, saveChat, deleteAllChats, type Chat, type ChatMsg } from "@/lib/store";
 
 export const runtime = "nodejs";
 
 function uid(session: unknown): string | null {
   const u = (session as { user?: { id?: string } })?.user;
   return u?.id ?? null;
+}
+
+function getIp(req: NextRequest): string {
+  return req.headers.get("x-forwarded-for")?.split(",")[0].trim() || req.headers.get("x-real-ip") || "unknown";
 }
 
 // GET /api/chats — list the signed-in user's saved chats (metadata only).
@@ -20,6 +25,10 @@ export async function GET() {
 export async function POST(req: NextRequest) {
   const id = uid(await auth());
   if (!id) return NextResponse.json({ error: "Not signed in." }, { status: 401 });
+
+  // Metered: each save writes to Redis — don't let one user drain the quota.
+  const rl = await checkRateLimit(getIp(req), "relaxed");
+  if (!rl.ok) return NextResponse.json({ error: "Too many saves. Slow down." }, { status: 429, headers: { "Retry-After": "60" } });
 
   // Bound payload size (a chat is capped at ~100 msgs × 8KB downstream anyway).
   if (Number(req.headers.get("content-length") || 0) > 200_000) {
@@ -54,4 +63,12 @@ export async function POST(req: NextRequest) {
   };
   await saveChat(id, chat);
   return NextResponse.json({ ok: true, chat });
+}
+
+// DELETE /api/chats — erase ALL of the signed-in user's saved chats (self-serve data deletion).
+export async function DELETE() {
+  const id = uid(await auth());
+  if (!id) return NextResponse.json({ error: "Not signed in." }, { status: 401 });
+  await deleteAllChats(id);
+  return NextResponse.json({ ok: true });
 }

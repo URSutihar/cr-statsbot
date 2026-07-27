@@ -1,0 +1,10 @@
+node_modules
+.next
+.git
+.env
+.env.local
+*.log
+.DS_Store
+.github
+tests
+AUDIT.md

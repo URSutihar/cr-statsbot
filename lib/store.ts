@@ -1,5 +1,11 @@
-// Persistence for signed-in users (Upstash Redis). Chats + profile are keyed by the
+// Persistence for signed-in users (Upstash Redis). Chats + metadata are keyed by the
 // authenticated Google user id — never by anything the client supplies.
+//
+// Layout per user:
+//   chats:{uid}      hash  id → full Chat (messages included)   — read one at a time
+//   chatmeta:{uid}   hash  id → ChatMeta (title + updatedAt)    — small, read for lists
+// The split keeps sidebar listing / save-eviction from hauling every message body
+// over the wire on each request.
 import { Redis } from "@upstash/redis";
 
 let client: Redis | null = null;
@@ -20,16 +26,22 @@ export type Chat = { id: string; title: string; messages: ChatMsg[]; updatedAt: 
 export type ChatMeta = { id: string; title: string; updatedAt: number };
 
 const chatsKey = (uid: string) => `chats:${uid}`;
-const profileKey = (uid: string) => `profile:${uid}`;
+const metaKey = (uid: string) => `chatmeta:${uid}`;
 const MAX_CHATS = 100;
 
 export async function listChats(uid: string): Promise<ChatMeta[]> {
   const r = db();
   if (!r) return [];
-  const all = (await r.hgetall<Record<string, Chat>>(chatsKey(uid))) || {};
-  return Object.values(all)
-    .map((c) => ({ id: c.id, title: c.title, updatedAt: c.updatedAt }))
-    .sort((a, b) => b.updatedAt - a.updatedAt);
+  let metas = Object.values((await r.hgetall<Record<string, ChatMeta>>(metaKey(uid))) || {});
+  // Lazy migration: users saved before the meta hash existed — rebuild it once from the full hash.
+  if (metas.length === 0) {
+    const all = (await r.hgetall<Record<string, Chat>>(chatsKey(uid))) || {};
+    metas = Object.values(all).map((c) => ({ id: c.id, title: c.title, updatedAt: c.updatedAt }));
+    if (metas.length > 0) {
+      await r.hset(metaKey(uid), Object.fromEntries(metas.map((m) => [m.id, m])));
+    }
+  }
+  return metas.sort((a, b) => b.updatedAt - a.updatedAt);
 }
 
 export async function getChat(uid: string, id: string): Promise<Chat | null> {
@@ -45,25 +57,25 @@ export async function saveChat(uid: string, chat: Chat): Promise<void> {
   const metas = await listChats(uid);
   if (metas.length >= MAX_CHATS && !metas.find((m) => m.id === chat.id)) {
     const oldest = metas[metas.length - 1];
-    if (oldest) await r.hdel(chatsKey(uid), oldest.id);
+    if (oldest) {
+      await r.hdel(chatsKey(uid), oldest.id);
+      await r.hdel(metaKey(uid), oldest.id);
+    }
   }
   await r.hset(chatsKey(uid), { [chat.id]: chat });
+  await r.hset(metaKey(uid), { [chat.id]: { id: chat.id, title: chat.title, updatedAt: chat.updatedAt } });
 }
 
 export async function deleteChat(uid: string, id: string): Promise<void> {
   const r = db();
   if (!r) return;
   await r.hdel(chatsKey(uid), id);
+  await r.hdel(metaKey(uid), id);
 }
 
-export async function getProfile(uid: string): Promise<Record<string, unknown> | null> {
-  const r = db();
-  if (!r) return null;
-  return (await r.hgetall(profileKey(uid))) ?? null;
-}
-
-export async function setProfile(uid: string, data: Record<string, unknown>): Promise<void> {
+// Erase everything stored for a user (self-serve data deletion).
+export async function deleteAllChats(uid: string): Promise<void> {
   const r = db();
   if (!r) return;
-  await r.hset(profileKey(uid), data);
+  await r.del(chatsKey(uid), metaKey(uid));
 }

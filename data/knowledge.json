@@ -1,0 +1,1575 @@
+{
+  "version": 1,
+  "updatedAt": "2026-07-22T15:40:55.554Z",
+  "source": "Curated by CR Statsbot from public Clash Royale strategy guides and the Clash Royale Wiki (clashroyale.fandom.com, CC-BY-SA). Roles seeded from data/cards.json.",
+  "deckTemplate": {
+    "size": 8,
+    "rules": [
+      "Exactly one primary win condition (a card that reliably takes towers).",
+      "Reliable AIR defense: at least two cards that can target air.",
+      "Splash / swarm-clear: at least one card that hits multiple ground targets (splash or a swarm-melter).",
+      "At least one spell; ideally a cheap spell (<=2) plus a medium spell (3-4) to reset/finish.",
+      "A defensive building OR a strong defensive troop the deck can plant to pull tanks (especially vs beatdown/cycle win conditions).",
+      "A low enough average elixir to cycle back to your win condition — most ladder decks sit between 2.6 and 4.4."
+    ],
+    "defaultMaxAvgElixir": 4.2
+  },
+  "archetypes": [
+    {
+      "id": "beatdown",
+      "name": "Beatdown",
+      "aliases": [
+        "golem beatdown",
+        "lavaloon",
+        "giant beatdown",
+        "tank beatdown"
+      ],
+      "definition": "Build one massive push behind a high-hitpoint tank so support troops shred towers while the tank soaks damage.",
+      "gameplan": "Park the tank at the back, stack support behind it as elixir allows, and roll the whole ball across the bridge on a big elixir lead (often a double-elixir push). Defend cheaply until you can afford the push.",
+      "winsAgainst": [
+        "slow control it can out-push",
+        "decks light on high single-target DPS"
+      ],
+      "losesTo": [
+        "fast cycle that out-cycles the push (e.g. 2.6 Hog)",
+        "Inferno Tower / Inferno Dragon",
+        "P.E.K.K.A-style single-target defense"
+      ],
+      "exampleWinConditions": [
+        "Golem",
+        "Lava Hound",
+        "Giant",
+        "Electro Giant",
+        "Goblin Giant"
+      ],
+      "skill": "medium",
+      "elixirFeel": "high (3.8-4.4 average)"
+    },
+    {
+      "id": "control",
+      "name": "Control",
+      "aliases": [
+        "defensive control",
+        "chip control"
+      ],
+      "definition": "Win defensive elixir trades all game, then convert small counter-push advantages into slow, inevitable tower chip.",
+      "gameplan": "Never overcommit. Defend with positive elixir trades, keep a cheap win condition (Miner, Graveyard, Hog) to punish, and out-value the opponent over three minutes. Save your medium spell for their key support.",
+      "winsAgainst": [
+        "beatdown (out-values the big push)",
+        "greedy decks that overcommit"
+      ],
+      "losesTo": [
+        "fast cycle chip it can't out-value",
+        "decks that outrange or out-cycle its defenses"
+      ],
+      "exampleWinConditions": [
+        "Miner",
+        "Graveyard",
+        "Hog Rider",
+        "X-Bow"
+      ],
+      "skill": "high",
+      "elixirFeel": "medium (3.2-3.8 average)"
+    },
+    {
+      "id": "cycle",
+      "name": "Cycle",
+      "aliases": [
+        "hog cycle",
+        "fast cycle",
+        "2.6 hog"
+      ],
+      "definition": "Run the cheapest possible deck so you reach your win condition far more often than the opponent can answer it.",
+      "gameplan": "Chip with a cheap win condition (Hog, Miner, Mortar) over and over, defend with cheap positive trades, and rely on out-cycling the opponent's counter to your win condition. Precise spell/defense placement is everything.",
+      "winsAgainst": [
+        "siege — X-Bow / Mortar (cheap defense + the win condition punishes the building)",
+        "beatdown (out-cycles the big push and chips)",
+        "most control and spell bait (cheap spells answer the bait)"
+      ],
+      "losesTo": [
+        "air beatdown like LavaLoon / Balloon (little air defense, the ground win condition can't hit air)",
+        "heavy splash or Mother Witch that erases the cheap cycle troops",
+        "decks that hard-counter its single win condition"
+      ],
+      "exampleWinConditions": [
+        "Hog Rider",
+        "Miner",
+        "Mortar"
+      ],
+      "skill": "very high",
+      "elixirFeel": "very low (2.6-3.1 average)"
+    },
+    {
+      "id": "siege",
+      "name": "Siege",
+      "aliases": [
+        "xbow",
+        "x-bow",
+        "mortar siege"
+      ],
+      "definition": "Deploy a long-range building that attacks the tower from your side of the arena, forcing the opponent to react to it.",
+      "gameplan": "Protect the siege building (X-Bow / Mortar) with cheap defensive cards and buildings, and let it tick the tower while you win defensive trades. Tenzin-style: place the X-Bow to also help defend.",
+      "winsAgainst": [
+        "beatdown / slow decks (chips them down before the push lands)",
+        "decks with no fast bridge pressure"
+      ],
+      "losesTo": [
+        "fast cycle that punishes the siege building (e.g. 2.6 Hog)",
+        "bridge spam and heavy spells (Rocket/Lightning) aimed at the building",
+        "decks that rush the undefended lane"
+      ],
+      "exampleWinConditions": [
+        "X-Bow",
+        "Mortar"
+      ],
+      "skill": "very high",
+      "elixirFeel": "low (2.9-3.4 average)"
+    },
+    {
+      "id": "bridge-spam",
+      "name": "Bridge Spam",
+      "aliases": [
+        "bridgespam",
+        "pekka bridge spam",
+        "ram rider bridge spam"
+      ],
+      "definition": "Punish the opponent the instant they overcommit by slamming fast, high-damage units at the bridge before they can defend.",
+      "gameplan": "Hold cards in hand, then drop two threats at the bridge simultaneously when the opponent is low on elixir. Fast units (Bandit, Royal Ghost, Battle Ram, Ram Rider) overwhelm a defense that isn't ready.",
+      "winsAgainst": [
+        "greedy / slow decks that overcommit elixir",
+        "siege it can rush before the building sets up"
+      ],
+      "losesTo": [
+        "solid defensive value + buildings that wall each threat",
+        "cheap cycle that answers threats one at a time"
+      ],
+      "exampleWinConditions": [
+        "Battle Ram",
+        "Ram Rider",
+        "Elite Barbarians",
+        "Mega Knight"
+      ],
+      "skill": "high",
+      "elixirFeel": "medium (3.4-3.9 average)"
+    },
+    {
+      "id": "bait",
+      "name": "Spell Bait",
+      "aliases": [
+        "log bait",
+        "spell bait",
+        "goblin bait"
+      ],
+      "definition": "Stack several cards that all die to the same small spell, so the opponent can only answer one threat at a time.",
+      "gameplan": "Force the opponent to spend their Log/Zap/Arrows on the wrong card, then punish with the card it would have countered (Goblin Barrel, Princess, Skeleton Army, Goblin Gang). Track their spell.",
+      "winsAgainst": [
+        "decks with only one small spell (out-baits it)",
+        "cycle decks without reliable splash"
+      ],
+      "losesTo": [
+        "splash-heavy decks (Valkyrie / Wizard / Bowler / Baby Dragon)",
+        "decks running multiple spells plus strong tower splash"
+      ],
+      "exampleWinConditions": [
+        "Goblin Barrel",
+        "Goblin Drill",
+        "Miner"
+      ],
+      "skill": "high",
+      "elixirFeel": "low-medium (3.1-3.6 average)"
+    },
+    {
+      "id": "hybrid",
+      "name": "Hybrid",
+      "aliases": [
+        "mixed",
+        "beatdown-control",
+        "control-cycle"
+      ],
+      "definition": "Blend two archetypes so the deck can shift plans mid-match and is harder to hard-counter.",
+      "gameplan": "Read the matchup: play the beatdown half against fast decks and the control/cycle half against heavy ones. Flexibility is the strength; a clear single game plan is the weakness.",
+      "winsAgainst": [
+        "decks that hard-commit to one plan"
+      ],
+      "losesTo": [
+        "focused decks that punish the 'in-between' elixir curve"
+      ],
+      "exampleWinConditions": [
+        "Hog Rider",
+        "Miner",
+        "Balloon",
+        "Royal Giant"
+      ],
+      "skill": "high",
+      "elixirFeel": "medium (3.3-3.9 average)"
+    }
+  ],
+  "roles": {
+    "Archer Queen": {
+      "role": "support-ranged",
+      "tags": [
+        "air-defense"
+      ]
+    },
+    "Archers": {
+      "role": "support-ranged",
+      "tags": [
+        "air-defense"
+      ]
+    },
+    "Baby Dragon": {
+      "role": "support-splash",
+      "tags": [
+        "air-defense",
+        "splash",
+        "air-unit"
+      ]
+    },
+    "Balloon": {
+      "role": "win-condition",
+      "tags": [
+        "air-unit"
+      ]
+    },
+    "Bandit": {
+      "role": "mini-tank",
+      "tags": [
+        "bridge-spam"
+      ]
+    },
+    "Barbarians": {
+      "role": "swarm",
+      "tags": []
+    },
+    "Bats": {
+      "role": "swarm",
+      "tags": [
+        "air-defense",
+        "cycle",
+        "air-unit"
+      ]
+    },
+    "Battle Healer": {
+      "role": "mini-tank",
+      "tags": []
+    },
+    "Battle Ram": {
+      "role": "win-condition",
+      "tags": []
+    },
+    "Berserker": {
+      "role": "mini-tank",
+      "tags": [
+        "cycle"
+      ]
+    },
+    "Bomber": {
+      "role": "ground-splash",
+      "tags": [
+        "splash",
+        "cycle"
+      ]
+    },
+    "Boss Bandit": {
+      "role": "mini-tank",
+      "tags": []
+    },
+    "Bowler": {
+      "role": "mini-tank",
+      "tags": [
+        "splash"
+      ]
+    },
+    "Cannon Cart": {
+      "role": "mini-tank",
+      "tags": []
+    },
+    "Dark Prince": {
+      "role": "mini-tank",
+      "tags": [
+        "splash"
+      ]
+    },
+    "Dart Goblin": {
+      "role": "support-splash",
+      "tags": [
+        "air-defense",
+        "splash"
+      ]
+    },
+    "Electro Dragon": {
+      "role": "support-splash",
+      "tags": [
+        "air-defense",
+        "splash",
+        "air-unit",
+        "reset-or-control"
+      ]
+    },
+    "Electro Giant": {
+      "role": "win-condition-tank",
+      "tags": [
+        "reset-or-control"
+      ]
+    },
+    "Electro Spirit": {
+      "role": "support-ranged",
+      "tags": [
+        "air-defense",
+        "cycle",
+        "reset-or-control"
+      ]
+    },
+    "Electro Wizard": {
+      "role": "support-ranged",
+      "tags": [
+        "air-defense",
+        "reset-or-control"
+      ]
+    },
+    "Elite Barbarians": {
+      "role": "win-condition",
+      "tags": [
+        "bridge-spam"
+      ]
+    },
+    "Elixir Golem": {
+      "role": "win-condition-tank",
+      "tags": []
+    },
+    "Executioner": {
+      "role": "support-splash",
+      "tags": [
+        "air-defense",
+        "splash"
+      ]
+    },
+    "Fire Spirit": {
+      "role": "support-ranged",
+      "tags": [
+        "air-defense",
+        "cycle"
+      ]
+    },
+    "Firecracker": {
+      "role": "support-splash",
+      "tags": [
+        "air-defense",
+        "splash"
+      ]
+    },
+    "Fisherman": {
+      "role": "mini-tank",
+      "tags": [
+        "control"
+      ]
+    },
+    "Flying Machine": {
+      "role": "support-ranged",
+      "tags": [
+        "air-defense",
+        "air-unit"
+      ]
+    },
+    "Furnace": {
+      "role": "support-ranged",
+      "tags": [
+        "air-defense"
+      ]
+    },
+    "Giant": {
+      "role": "win-condition-tank",
+      "tags": []
+    },
+    "Giant Skeleton": {
+      "role": "mini-tank",
+      "tags": [
+        "splash"
+      ]
+    },
+    "Goblin Demolisher": {
+      "role": "win-condition",
+      "tags": []
+    },
+    "Goblin Gang": {
+      "role": "swarm",
+      "tags": []
+    },
+    "Goblin Giant": {
+      "role": "win-condition-tank",
+      "tags": []
+    },
+    "Goblin Machine": {
+      "role": "win-condition",
+      "tags": []
+    },
+    "Goblins": {
+      "role": "swarm",
+      "tags": [
+        "cycle"
+      ]
+    },
+    "Goblinstein": {
+      "role": "support-ranged",
+      "tags": [
+        "air-defense"
+      ]
+    },
+    "Golden Knight": {
+      "role": "mini-tank",
+      "tags": []
+    },
+    "Golem": {
+      "role": "win-condition-tank",
+      "tags": []
+    },
+    "Guards": {
+      "role": "swarm",
+      "tags": []
+    },
+    "Heal Spirit": {
+      "role": "support-ranged",
+      "tags": [
+        "air-defense",
+        "cycle"
+      ]
+    },
+    "Hog Rider": {
+      "role": "win-condition",
+      "tags": []
+    },
+    "Hunter": {
+      "role": "support-splash",
+      "tags": [
+        "air-defense",
+        "splash"
+      ]
+    },
+    "Ice Golem": {
+      "role": "mini-tank",
+      "tags": [
+        "cycle",
+        "air-defense"
+      ]
+    },
+    "Ice Spirit": {
+      "role": "support-ranged",
+      "tags": [
+        "air-defense",
+        "cycle"
+      ]
+    },
+    "Ice Wizard": {
+      "role": "support-ranged",
+      "tags": [
+        "air-defense",
+        "reset-or-control"
+      ]
+    },
+    "Inferno Dragon": {
+      "role": "support-ranged",
+      "tags": [
+        "air-defense",
+        "air-unit"
+      ]
+    },
+    "Knight": {
+      "role": "mini-tank",
+      "tags": []
+    },
+    "Lava Hound": {
+      "role": "win-condition-tank",
+      "tags": [
+        "air-unit"
+      ]
+    },
+    "Little Prince": {
+      "role": "support-ranged",
+      "tags": [
+        "air-defense",
+        "reset-or-control"
+      ]
+    },
+    "Lumberjack": {
+      "role": "mini-tank",
+      "tags": []
+    },
+    "Magic Archer": {
+      "role": "support-splash",
+      "tags": [
+        "air-defense",
+        "splash"
+      ]
+    },
+    "Mega Knight": {
+      "role": "win-condition",
+      "tags": []
+    },
+    "Mega Minion": {
+      "role": "support-ranged",
+      "tags": [
+        "air-defense",
+        "air-unit"
+      ]
+    },
+    "Mighty Miner": {
+      "role": "mini-tank",
+      "tags": []
+    },
+    "Miner": {
+      "role": "win-condition",
+      "tags": []
+    },
+    "Mini P.E.K.K.A.": {
+      "role": "mini-tank",
+      "tags": []
+    },
+    "Minion Horde": {
+      "role": "swarm",
+      "tags": [
+        "air-defense",
+        "air-unit"
+      ]
+    },
+    "Minions": {
+      "role": "swarm",
+      "tags": [
+        "air-defense",
+        "air-unit"
+      ]
+    },
+    "Monk": {
+      "role": "mini-tank",
+      "tags": []
+    },
+    "Mother Witch": {
+      "role": "support-splash",
+      "tags": [
+        "air-defense",
+        "splash"
+      ]
+    },
+    "Musketeer": {
+      "role": "support-ranged",
+      "tags": [
+        "air-defense"
+      ]
+    },
+    "Night Witch": {
+      "role": "ground-splash",
+      "tags": [
+        "splash"
+      ]
+    },
+    "P.E.K.K.A.": {
+      "role": "mini-tank",
+      "tags": []
+    },
+    "Phoenix": {
+      "role": "support-splash",
+      "tags": [
+        "air-defense",
+        "splash",
+        "air-unit"
+      ]
+    },
+    "Prince": {
+      "role": "mini-tank",
+      "tags": []
+    },
+    "Princess": {
+      "role": "support-splash",
+      "tags": [
+        "air-defense",
+        "splash"
+      ]
+    },
+    "Raging Prince": {
+      "role": "support",
+      "tags": []
+    },
+    "Ram Rider": {
+      "role": "win-condition",
+      "tags": []
+    },
+    "Rascals": {
+      "role": "mini-tank",
+      "tags": []
+    },
+    "Ronin": {
+      "role": "mini-tank",
+      "tags": []
+    },
+    "Royal Ghost": {
+      "role": "mini-tank",
+      "tags": [
+        "bridge-spam"
+      ]
+    },
+    "Royal Giant": {
+      "role": "win-condition-tank",
+      "tags": []
+    },
+    "Royal Hogs": {
+      "role": "win-condition",
+      "tags": []
+    },
+    "Royal Recruits": {
+      "role": "swarm",
+      "tags": []
+    },
+    "Rune Giant": {
+      "role": "mini-tank",
+      "tags": []
+    },
+    "Santa Hog Rider": {
+      "role": "win-condition",
+      "tags": []
+    },
+    "Skeleton Army": {
+      "role": "swarm",
+      "tags": []
+    },
+    "Skeleton Barrel": {
+      "role": "win-condition",
+      "tags": [
+        "air-unit"
+      ]
+    },
+    "Skeleton Dragons": {
+      "role": "support-ranged",
+      "tags": [
+        "air-defense",
+        "air-unit"
+      ]
+    },
+    "Skeleton King": {
+      "role": "mini-tank",
+      "tags": []
+    },
+    "Skeletons": {
+      "role": "swarm",
+      "tags": [
+        "cycle"
+      ]
+    },
+    "Sparky": {
+      "role": "support-splash",
+      "tags": [
+        "splash",
+        "reset-or-control"
+      ]
+    },
+    "Spear Goblins": {
+      "role": "swarm",
+      "tags": [
+        "air-defense",
+        "cycle"
+      ]
+    },
+    "Spirit Empress": {
+      "role": "ground-splash",
+      "tags": [
+        "splash"
+      ]
+    },
+    "Super Archers": {
+      "role": "support-splash",
+      "tags": [
+        "air-defense",
+        "splash"
+      ]
+    },
+    "Super Ice Golem": {
+      "role": "tank",
+      "tags": []
+    },
+    "Super Knight": {
+      "role": "mini-tank",
+      "tags": []
+    },
+    "Super Lava Hound": {
+      "role": "tank",
+      "tags": [
+        "air-unit"
+      ]
+    },
+    "Super Magic Archer": {
+      "role": "support-splash",
+      "tags": [
+        "air-defense",
+        "splash"
+      ]
+    },
+    "Super Mini P.E.K.K.A.": {
+      "role": "mini-tank",
+      "tags": []
+    },
+    "Super Witch": {
+      "role": "support-splash",
+      "tags": [
+        "air-defense",
+        "splash"
+      ]
+    },
+    "Suspicious Bush": {
+      "role": "support",
+      "tags": [
+        "cycle"
+      ]
+    },
+    "Terry": {
+      "role": "support",
+      "tags": []
+    },
+    "Three Musketeers": {
+      "role": "win-condition",
+      "tags": []
+    },
+    "Valkyrie": {
+      "role": "mini-tank",
+      "tags": [
+        "splash"
+      ]
+    },
+    "Wall Breakers": {
+      "role": "win-condition",
+      "tags": [
+        "cycle"
+      ]
+    },
+    "Witch": {
+      "role": "support-splash",
+      "tags": [
+        "air-defense",
+        "splash"
+      ]
+    },
+    "Wizard": {
+      "role": "support-splash",
+      "tags": [
+        "air-defense",
+        "splash"
+      ]
+    },
+    "Wizard Trio": {
+      "role": "support-splash",
+      "tags": [
+        "air-defense",
+        "splash"
+      ]
+    },
+    "Zappies": {
+      "role": "swarm",
+      "tags": [
+        "air-defense",
+        "reset-or-control"
+      ]
+    },
+    "Barbarian Hut": {
+      "role": "building-spawner",
+      "tags": []
+    },
+    "Barbarian Launcher": {
+      "role": "win-condition",
+      "tags": []
+    },
+    "Bomb Tower": {
+      "role": "building-defensive",
+      "tags": []
+    },
+    "Cannon": {
+      "role": "building-defensive",
+      "tags": []
+    },
+    "Elixir Collector": {
+      "role": "elixir-pump",
+      "tags": []
+    },
+    "Goblin Cage": {
+      "role": "building-defensive",
+      "tags": []
+    },
+    "Goblin Drill": {
+      "role": "win-condition",
+      "tags": []
+    },
+    "Goblin Hut": {
+      "role": "building-spawner",
+      "tags": []
+    },
+    "Inferno Tower": {
+      "role": "building-defensive",
+      "tags": []
+    },
+    "Mortar": {
+      "role": "win-condition",
+      "tags": []
+    },
+    "Party Hut": {
+      "role": "building-spawner",
+      "tags": [
+        "air-defense"
+      ]
+    },
+    "Rocket Silo": {
+      "role": "win-condition",
+      "tags": []
+    },
+    "Tesla": {
+      "role": "building-defensive",
+      "tags": [
+        "air-defense"
+      ]
+    },
+    "Tombstone": {
+      "role": "building-spawner",
+      "tags": []
+    },
+    "X-Bow": {
+      "role": "win-condition",
+      "tags": []
+    },
+    "Arrows": {
+      "role": "spell-medium",
+      "tags": [
+        "air-defense"
+      ]
+    },
+    "Barbarian Barrel": {
+      "role": "spell-small",
+      "tags": [
+        "cycle"
+      ]
+    },
+    "Clone": {
+      "role": "utility-spell",
+      "tags": []
+    },
+    "Earthquake": {
+      "role": "spell-medium",
+      "tags": []
+    },
+    "Fireball": {
+      "role": "spell-medium",
+      "tags": [
+        "air-defense"
+      ]
+    },
+    "Freeze": {
+      "role": "spell-medium",
+      "tags": [
+        "air-defense",
+        "reset-or-control"
+      ]
+    },
+    "Giant Snowball": {
+      "role": "spell-small",
+      "tags": [
+        "air-defense",
+        "cycle",
+        "reset-or-control"
+      ]
+    },
+    "Goblin Barrel": {
+      "role": "win-condition-spell",
+      "tags": []
+    },
+    "Goblin Curse": {
+      "role": "utility-spell",
+      "tags": [
+        "reset-or-control"
+      ]
+    },
+    "Graveyard": {
+      "role": "win-condition-spell",
+      "tags": []
+    },
+    "Heal": {
+      "role": "utility-spell",
+      "tags": [
+        "cycle"
+      ]
+    },
+    "Lightning": {
+      "role": "spell-big",
+      "tags": [
+        "reset-or-control"
+      ]
+    },
+    "Mirror": {
+      "role": "utility-spell",
+      "tags": [
+        "cycle"
+      ]
+    },
+    "Party Rocket": {
+      "role": "spell-big",
+      "tags": []
+    },
+    "Poison": {
+      "role": "spell-medium",
+      "tags": []
+    },
+    "Rage": {
+      "role": "utility-spell",
+      "tags": [
+        "cycle"
+      ]
+    },
+    "Rocket": {
+      "role": "spell-big",
+      "tags": [
+        "air-defense"
+      ]
+    },
+    "Royal Delivery": {
+      "role": "spell-medium",
+      "tags": [
+        "air-defense"
+      ]
+    },
+    "The Log": {
+      "role": "spell-small",
+      "tags": [
+        "cycle"
+      ]
+    },
+    "Tornado": {
+      "role": "spell-medium",
+      "tags": [
+        "air-defense",
+        "reset-or-control"
+      ]
+    },
+    "Vines": {
+      "role": "utility-spell",
+      "tags": []
+    },
+    "Void": {
+      "role": "spell-medium",
+      "tags": [
+        "air-defense",
+        "reset-or-control"
+      ]
+    },
+    "Warmth": {
+      "role": "utility-spell",
+      "tags": [
+        "cycle"
+      ]
+    },
+    "Zap": {
+      "role": "spell-small",
+      "tags": [
+        "air-defense",
+        "cycle",
+        "reset-or-control"
+      ]
+    },
+    "Baby Goblins": {
+      "role": "tower-troop",
+      "tags": [
+        "air-defense"
+      ]
+    },
+    "Cannoneer": {
+      "role": "tower-troop",
+      "tags": [
+        "air-defense"
+      ]
+    },
+    "Dagger Duchess": {
+      "role": "tower-troop",
+      "tags": [
+        "air-defense"
+      ]
+    },
+    "Royal Chef": {
+      "role": "tower-troop",
+      "tags": [
+        "air-defense"
+      ]
+    },
+    "Tower Princess": {
+      "role": "tower-troop",
+      "tags": [
+        "air-defense"
+      ]
+    }
+  },
+  "namedDecks": [
+    {
+      "id": "2.6-hog-cycle",
+      "name": "2.6 Hog Cycle",
+      "aliases": [
+        "2.6 hog",
+        "hog cycle",
+        "classic hog cycle"
+      ],
+      "archetype": "cycle",
+      "signature": [
+        "Hog Rider",
+        "Cannon",
+        "Musketeer",
+        "Ice Golem",
+        "Skeletons",
+        "Ice Spirit",
+        "The Log",
+        "Fireball"
+      ],
+      "strongAgainst": [
+        "X-Bow and Mortar siege — you out-cycle the building and the Hog punishes it directly (favorable)",
+        "Golem / Giant / beatdown — out-cycle the big push, Cannon + Ice Golem kite, Hog chips the other side",
+        "Graveyard and most spell bait — The Log + Fireball clear the swarm and value-punish",
+        "Most slow control decks — relentless Hog pressure out-tempos them"
+      ],
+      "tough": [
+        "LavaLoon and Balloon air beatdown — Hog can't hit air and Musketeer alone struggles to defend it",
+        "Mother Witch — turns your Skeletons/Ice Spirit/cycle troops into hog pigs that attack you",
+        "Heavy splash (Bowler, Valkyrie, Wizard, Magic Archer) — erases your cheap cycle troops for value",
+        "Ram Rider / Elixir Golem / strong beatdown if your Cannon is out of cycle when it comes"
+      ],
+      "notes": "Skill-intensive. Wins on precise Hog placement, cheap positive-elixir defense, and out-cycling the opponent's Hog counter. Fireball + The Log is the signature value punish."
+    },
+    {
+      "id": "hog-eq",
+      "name": "Hog Earthquake Cycle",
+      "aliases": [
+        "hog eq",
+        "hog quake"
+      ],
+      "archetype": "cycle",
+      "signature": [
+        "Hog Rider",
+        "Earthquake",
+        "Cannon",
+        "Musketeer",
+        "Skeletons",
+        "Ice Spirit",
+        "The Log"
+      ],
+      "strongAgainst": [
+        "Buildings and siege — Earthquake wrecks the defending building so Hog connects",
+        "Swarm/graveyard defenses",
+        "Beatdown (out-cycles)"
+      ],
+      "tough": [
+        "Air beatdown (LavaLoon/Balloon)",
+        "Heavy splash on cycle troops",
+        "Decks that don't rely on a building to stop Hog"
+      ],
+      "notes": "Like 2.6 Hog but Earthquake denies defensive buildings and chips; even better vs siege/building decks."
+    },
+    {
+      "id": "xbow-2.9",
+      "name": "X-Bow 2.9",
+      "aliases": [
+        "xbow",
+        "x-bow",
+        "xbow cycle"
+      ],
+      "archetype": "siege",
+      "signature": [
+        "X-Bow",
+        "Tesla",
+        "Archers",
+        "Knight",
+        "Skeletons",
+        "Ice Spirit",
+        "The Log",
+        "Fireball"
+      ],
+      "strongAgainst": [
+        "Beatdown — chips before the push arrives, Tesla + Knight defend the tank",
+        "Slow / greedy decks",
+        "Single big tanks"
+      ],
+      "tough": [
+        "2.6 Hog and fast cycle that punish the X-Bow lane",
+        "Bridge spam (Bandit, Ram Rider, Battle Ram) that rushes",
+        "Rocket/Lightning + Fireball aimed at the X-Bow"
+      ],
+      "notes": "Defensive siege; place X-Bow to defend AND chip. Struggles when forced to over-defend."
+    },
+    {
+      "id": "log-bait",
+      "name": "Log Bait (Goblin Barrel)",
+      "aliases": [
+        "log bait",
+        "goblin barrel bait",
+        "logbait"
+      ],
+      "archetype": "bait",
+      "signature": [
+        "Goblin Barrel",
+        "Princess",
+        "Goblin Gang",
+        "Inferno Tower",
+        "Knight",
+        "Rocket",
+        "The Log",
+        "Ice Spirit"
+      ],
+      "strongAgainst": [
+        "Decks with only one small spell — you out-bait The Log/Zap then punish",
+        "Single-target defenses that can't clear the goblins"
+      ],
+      "tough": [
+        "Splash-heavy decks (Valkyrie, Wizard, Bowler, Baby Dragon)",
+        "Fast cycle with reliable splash + its own spell to answer the barrel"
+      ],
+      "notes": "Bait the opponent's small spell onto the wrong card, then land the Goblin Barrel. Track their spell."
+    },
+    {
+      "id": "lavaloon",
+      "name": "LavaLoon",
+      "aliases": [
+        "lavaloon",
+        "lava hound balloon",
+        "lava loon"
+      ],
+      "archetype": "beatdown",
+      "signature": [
+        "Lava Hound",
+        "Balloon",
+        "Mega Minion",
+        "Flying Machine",
+        "Baby Dragon",
+        "Tombstone",
+        "Fireball",
+        "Zap"
+      ],
+      "strongAgainst": [
+        "Ground decks with weak air defense (many Hog cycle builds)",
+        "Slow control that can't race the air push"
+      ],
+      "tough": [
+        "Stacked air defense (Musketeer + Tesla + Mega Minion)",
+        "Fast cycle that rushes the other lane while the Hound is at the back",
+        "Inferno Dragon / Inferno Tower on the Hound"
+      ],
+      "notes": "Air beatdown; the Hound soaks air defense so the Balloon connects. Slow, commitment-heavy."
+    },
+    {
+      "id": "golem-beatdown",
+      "name": "Golem Beatdown",
+      "aliases": [
+        "golem",
+        "golem beatdown",
+        "golem nw"
+      ],
+      "archetype": "beatdown",
+      "signature": [
+        "Golem",
+        "Night Witch",
+        "Baby Dragon",
+        "Mega Minion",
+        "Lightning",
+        "Tornado",
+        "Elixir Collector",
+        "Barbarian Barrel"
+      ],
+      "strongAgainst": [
+        "Control it can out-push",
+        "Decks lacking high single-target DPS"
+      ],
+      "tough": [
+        "2.6 Hog / fast cycle that out-cycles the Golem",
+        "Inferno Tower / Inferno Dragon",
+        "P.E.K.K.A or Mini P.E.K.K.A on defense"
+      ],
+      "notes": "Build the Golem push from the back on a big elixir lead; weak while the Golem is charging."
+    },
+    {
+      "id": "pekka-bridge-spam",
+      "name": "P.E.K.K.A Bridge Spam",
+      "aliases": [
+        "pekka bs",
+        "pekka bridge spam",
+        "pekka bridgespam"
+      ],
+      "archetype": "bridge-spam",
+      "signature": [
+        "P.E.K.K.A.",
+        "Battle Ram",
+        "Bandit",
+        "Royal Ghost",
+        "Electro Wizard",
+        "Magic Archer",
+        "Poison",
+        "Zap"
+      ],
+      "strongAgainst": [
+        "Greedy beatdown (P.E.K.K.A eats the tank, then counter-push)",
+        "Siege it can rush"
+      ],
+      "tough": [
+        "Cheap cycle that walls each bridge threat",
+        "Swarm + building defenses that stall the P.E.K.K.A"
+      ],
+      "notes": "Defend with P.E.K.K.A, then slam Bandit/Battle Ram at the bridge on the counter-push."
+    },
+    {
+      "id": "royal-giant",
+      "name": "Royal Giant",
+      "aliases": [
+        "royal giant",
+        "rg",
+        "rg fisherman"
+      ],
+      "archetype": "beatdown",
+      "signature": [
+        "Royal Giant",
+        "Fisherman",
+        "Hunter",
+        "Mother Witch",
+        "Electro Dragon",
+        "Lightning",
+        "Skeletons",
+        "The Log"
+      ],
+      "strongAgainst": [
+        "Decks with weak building/defense to stop the RG",
+        "Slow decks that let RG lock on"
+      ],
+      "tough": [
+        "Inferno Tower / Inferno Dragon",
+        "P.E.K.K.A / Mini P.E.K.K.A",
+        "Fast pressure in the other lane"
+      ],
+      "notes": "RG attacks from just past the bridge; Fisherman pulls threats. Struggles vs high single-target DPS."
+    },
+    {
+      "id": "graveyard-control",
+      "name": "Graveyard Control",
+      "aliases": [
+        "graveyard",
+        "gy poison",
+        "graveyard poison"
+      ],
+      "archetype": "control",
+      "signature": [
+        "Graveyard",
+        "Poison",
+        "Knight",
+        "Baby Dragon",
+        "Musketeer",
+        "Tornado",
+        "Ice Wizard",
+        "Barbarian Barrel"
+      ],
+      "strongAgainst": [
+        "Beatdown (out-values the push)",
+        "Decks without splash to clear the skeletons"
+      ],
+      "tough": [
+        "Valkyrie / strong ground splash + fast cycle",
+        "Big beatdown that outraces the chip"
+      ],
+      "notes": "Poison clears defenders so Graveyard skeletons connect; Tornado bundles the defense."
+    },
+    {
+      "id": "miner-wallbreakers",
+      "name": "Miner Wall Breakers",
+      "aliases": [
+        "miner wb",
+        "miner wallbreakers",
+        "miner control"
+      ],
+      "archetype": "cycle",
+      "signature": [
+        "Miner",
+        "Wall Breakers",
+        "Bats",
+        "Magic Archer",
+        "Fire Spirit",
+        "Skeletons",
+        "The Log",
+        "Bomb Tower"
+      ],
+      "strongAgainst": [
+        "Slow decks that can't answer chip + Wall Breakers",
+        "Beatdown (out-cycles, chips)"
+      ],
+      "tough": [
+        "Heavy splash that clears Bats/Skeletons",
+        "Buildings + swarm that neutralize Wall Breakers"
+      ],
+      "notes": "Chip with Miner while Wall Breakers force tower damage; very fast, defense-light."
+    }
+  ],
+  "synergies": [
+    {
+      "cards": [
+        "Hog Rider",
+        "Ice Golem"
+      ],
+      "note": "Ice Golem soaks the building/defense while Hog connects; classic 2.6-style cycle push."
+    },
+    {
+      "cards": [
+        "Giant",
+        "Witch"
+      ],
+      "note": "Giant tanks while Witch spawns skeletons and adds splash behind him."
+    },
+    {
+      "cards": [
+        "Golem",
+        "Night Witch"
+      ],
+      "note": "Night Witch bats swarm behind the Golem tank for heavy beatdown pressure."
+    },
+    {
+      "cards": [
+        "Lava Hound",
+        "Balloon"
+      ],
+      "note": "Lavaloon: Hound soaks air defense, Balloon connects for huge tower damage."
+    },
+    {
+      "cards": [
+        "Miner",
+        "Poison"
+      ],
+      "note": "Chip control combo: Miner tanks the tower while Poison clears defenders and adds chip."
+    },
+    {
+      "cards": [
+        "Graveyard",
+        "Poison"
+      ],
+      "note": "Poison stops the defending swarm so Graveyard skeletons connect on the tower."
+    },
+    {
+      "cards": [
+        "P.E.K.K.A.",
+        "Battle Ram"
+      ],
+      "note": "PEKKA bridge spam: PEKKA defends, then counter-pushes with Battle Ram/Bandit at the bridge."
+    },
+    {
+      "cards": [
+        "Goblin Barrel",
+        "Princess"
+      ],
+      "note": "Log-bait core: both bait the same small spell; whichever survives punishes."
+    },
+    {
+      "cards": [
+        "X-Bow",
+        "Tesla"
+      ],
+      "note": "Siege backbone: Tesla defends tanks while X-Bow chips the tower."
+    },
+    {
+      "cards": [
+        "Balloon",
+        "Freeze"
+      ],
+      "note": "Freeze locks the defense so the Balloon lands its full damage."
+    },
+    {
+      "cards": [
+        "Electro Giant",
+        "Tornado"
+      ],
+      "note": "Tornado drags troops into the Electro Giant's reflect zone for extra damage."
+    },
+    {
+      "cards": [
+        "Royal Hogs",
+        "Fireball"
+      ],
+      "note": "Fireball softens defenders so all four Royal Hogs connect together."
+    }
+  ],
+  "counters": [
+    {
+      "threat": "Big single tank (Golem, Giant, Royal Giant)",
+      "answers": [
+        "Inferno Tower",
+        "Inferno Dragon",
+        "P.E.K.K.A.",
+        "Mini P.E.K.K.A."
+      ],
+      "note": "Ramping/high single-target DPS melts one big body fast."
+    },
+    {
+      "threat": "Swarms (Skeleton Army, Goblin Gang, Minion Horde)",
+      "answers": [
+        "Arrows",
+        "Zap",
+        "The Log",
+        "Valkyrie",
+        "Baby Dragon",
+        "Wizard"
+      ],
+      "note": "Splash clears the whole group for a positive trade."
+    },
+    {
+      "threat": "Balloon / air beatdown",
+      "answers": [
+        "Tesla",
+        "Musketeer",
+        "Mega Minion",
+        "Inferno Dragon",
+        "Archers"
+      ],
+      "note": "Reliable air-targeting DPS."
+    },
+    {
+      "threat": "Sparky",
+      "answers": [
+        "Zap",
+        "Electro Spirit",
+        "Electro Wizard",
+        "cheap swarm to bait the shot"
+      ],
+      "note": "Reset its charge or bait the hit, then swarm."
+    },
+    {
+      "threat": "Hog Rider / cheap cycle win conditions",
+      "answers": [
+        "Cannon",
+        "Tesla",
+        "Tombstone",
+        "Bomb Tower"
+      ],
+      "note": "A cheap defensive building pulls it to center for a positive trade."
+    },
+    {
+      "threat": "Inferno Tower / Inferno Dragon",
+      "answers": [
+        "Zap",
+        "Electro Spirit",
+        "Lightning",
+        "Electro Wizard"
+      ],
+      "note": "Reset the beam before it ramps to max damage."
+    },
+    {
+      "threat": "X-Bow / Mortar siege",
+      "answers": [
+        "Fast bridge units",
+        "Ram Rider",
+        "Miner + swarm",
+        "a tank at the bridge"
+      ],
+      "note": "Force them to defend so the siege building can't lock onto your tower."
+    },
+    {
+      "threat": "Graveyard",
+      "answers": [
+        "Valkyrie",
+        "Baby Dragon",
+        "Bomber",
+        "Poison",
+        "Barbarians"
+      ],
+      "note": "Splash or a tanky ground troop clears skeletons as they spawn."
+    }
+  ],
+  "interactions": [
+    {
+      "combo": "Fireball + Zap",
+      "effect": "Two-spell 'value' finisher: kills Musketeer/Wizard-tier support and resets/finishes off what Fireball leaves."
+    },
+    {
+      "combo": "The Log",
+      "effect": "Rolls through and knocks back all ground troops and the Princess/Goblin Barrel; does not hit air."
+    },
+    {
+      "combo": "Tornado + Executioner/Bowler/Bomb Tower",
+      "effect": "Pull troops into one spot for maximum splash; can also pull to your own king tower to activate it early."
+    },
+    {
+      "combo": "Zap / Electro Spirit stun",
+      "effect": "0.5s stun resets Inferno's charge, Sparky's charge, and interrupts channeling attacks."
+    },
+    {
+      "combo": "Rocket / Lightning to the tower",
+      "effect": "Big spells can be used as a chip win condition or finisher, but deal reduced damage to crown towers — never assume full damage."
+    },
+    {
+      "combo": "Ice Spirit / Electro Spirit freeze-stun",
+      "effect": "Brief freeze buys a hit or resets a target; great cheap defensive tempo."
+    }
+  ],
+  "lore": [
+    {
+      "topic": "The King",
+      "aliases": [
+        "king tower",
+        "the king"
+      ],
+      "text": "The King is the ruler you play as and the face on the King Tower, the central tower that fires only once an activated troop or spell wakes it or a Princess Tower falls. Taking down the enemy King Tower is an instant win."
+    },
+    {
+      "topic": "Princess Towers",
+      "aliases": [
+        "arena towers",
+        "princess tower",
+        "crown towers"
+      ],
+      "text": "The two Princess Towers guard each lane. Destroying one earns a crown and opens that lane; each match is a race to earn more crowns (tower destructions) than the opponent before time runs out."
+    },
+    {
+      "topic": "Arenas",
+      "aliases": [
+        "arena",
+        "arenas",
+        "ladder arenas"
+      ],
+      "text": "Players climb through themed Arenas (Goblin Stadium, Bone Pit, Barbarian Bowl, P.E.K.K.A.'s Playhouse, Legendary Arena, and beyond) as they gain trophies. Each arena unlocks new cards, and its name/theme reflects the cards first found there."
+    },
+    {
+      "topic": "Champions",
+      "aliases": [
+        "champion",
+        "champions"
+      ],
+      "text": "Champions are the rarest card class, introduced in 2021. Only one Champion may be used per deck, they cost an extra slot, and each has an activatable Ability (e.g. Archer Queen's cloak, Skeleton King's soul-summon, Golden Knight's dash)."
+    },
+    {
+      "topic": "Card Evolutions",
+      "aliases": [
+        "evolution",
+        "evolutions",
+        "evo"
+      ],
+      "text": "Evolutions, added in 2023, are upgraded versions of existing cards that charge up after a number of cycles and gain a powerful new effect for one deployment (e.g. Evolution Knight's shield, Evolution Skeletons' extra skeletons)."
+    },
+    {
+      "topic": "Clash universe",
+      "aliases": [
+        "supercell",
+        "clash of clans",
+        "lore",
+        "story"
+      ],
+      "text": "Clash Royale is set in the same Supercell 'Clash' universe as Clash of Clans, reusing characters like the Barbarians, Giant, P.E.K.K.A., Wizard and Goblins, reimagined as collectible battle cards for 1v1 tower-duel combat."
+    },
+    {
+      "topic": "Clans and Clan Wars",
+      "aliases": [
+        "clan",
+        "clans",
+        "clan war",
+        "river race"
+      ],
+      "text": "Players join Clans to donate cards and compete together in Clan Wars / the River Race, where clans paddle boats down a river by winning battles and completing duels to earn Clan War Trophies."
+    },
+    {
+      "topic": "Ladder and Path of Legends",
+      "aliases": [
+        "ladder",
+        "path of legends",
+        "ranked",
+        "trophy road"
+      ],
+      "text": "Trophy Road (classic ladder) uses card levels, while Path of Legends (Ranked) equalizes everyone to tournament-standard level 11 so matches are decided by skill and deck rather than card upgrades."
+    }
+  ]
+}

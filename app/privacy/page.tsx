@@ -35,12 +35,19 @@ export default function Privacy() {
       <p>We use PostHog for <strong>cookieless</strong> product analytics — anonymous, per-session usage (pageviews, clicks) with no cookies, no cross-site tracking, and no persistent identifier. That&apos;s why there&apos;s no cookie banner. We don&apos;t sell data or run ad trackers.</p>
 
       <h2>Deleting your data</h2>
-      <p>Guest: clear this site&apos;s browser storage. Signed in: use “Switch account”/sign out and clear storage; to erase your saved chats from our database, contact us and we&apos;ll delete everything keyed to your account.</p>
+      <p>
+        Guest: clear this site&apos;s browser storage. Signed in: open <strong>Settings → “Delete all my saved chats”</strong> in the app
+        to erase everything stored for your account instantly, then sign out and clear storage. Questions or manual deletion requests:{" "}
+        <a href="mailto:uraj2800@gmail.com">uraj2800@gmail.com</a>.
+      </p>
 
       <h2>Unofficial fan project</h2>
       <p>
         This material is unofficial and is not endorsed by Supercell. For more information see Supercell&apos;s{" "}
         <a href="https://supercell.com/en/fan-content-policy/" target="_blank" rel="noopener noreferrer">Fan Content Policy</a>.
+        {" "}Card statistics are sourced from the community-maintained{" "}
+        <a href="https://clashroyale.fandom.com" target="_blank" rel="noopener noreferrer">Clash Royale Wiki</a>{" "}
+        (<a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">CC-BY-SA</a>).
       </p>
 
       <p className="legal-foot"><Link href="/app">Open app →</Link></p>
